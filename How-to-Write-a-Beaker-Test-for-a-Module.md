@@ -94,16 +94,9 @@ These files indicate the nodes (or hosts) that the tests will be run on.  By def
 
 Nodes are pulled from <a href = "http://puppet-vagrant-boxes.puppetlabs.com/">Puppet Labs Vagrant Boxes</a>.
 
-Example node files:
+Example node files can be found here: 
 
-    centos-59-x64.yml
-    centos-64-x64.yml
-    debian-607-x64.yml
-    debian-70rc1-x64.yml
-    fedora-18-x64.yml
-    sles-11sp1-x64.yml
-    ubuntu-server-10044-x64.yml
-    ubuntu-server-12042-x64.yml
+* [Puppet Labs example Vagrant node files](https://github.com/puppetlabs/beaker/wiki/Example-Vagrant-Hosts-Files)
 
 Create the nodesets directory.  From module's top level directory:
 
