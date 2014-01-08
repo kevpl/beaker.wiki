@@ -1,4 +1,3 @@
-![Beaker Muppet Image](http://static4.wikia.nocookie.net/__cb20101015151248/muppet/images/0/05/Beaker.jpg)
 #Beaker!
 ##The Overview
 
