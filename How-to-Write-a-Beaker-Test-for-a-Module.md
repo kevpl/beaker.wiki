@@ -1,10 +1,10 @@
 
-
  
 #Beaker for Modules
 ##Read the Beaker Docs
 
-How To Write a Beaker Test
+[Beaker Wiki Home](https://github.com/puppetlabs/beaker/wiki)
+
 <a href = "http://rubydoc.info/github/puppetlabs/beaker/frames">Beaker DSL API</a>
 
 ##beaker-rspec Details
@@ -35,7 +35,7 @@ Typical Workflow
 
 ##Building your Module Testing Environment
 
-Using puppetlabs-mysql as an example module
+Using puppetlabs-mysql as an example module.
 
 ###Clone the module repository of the module that you wish to test
 
