@@ -1,9 +1,8 @@
-
  
 #Beaker for Modules
 ##Read the Beaker Docs
 
-[Beaker Wiki Home](https://github.com/puppetlabs/beaker/wiki)
+[Beaker How To](https://github.com/puppetlabs/beaker/wiki)
 
 <a href = "http://rubydoc.info/github/puppetlabs/beaker/frames">Beaker DSL API</a>
 
