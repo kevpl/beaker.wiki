@@ -4,7 +4,7 @@ HOSTS:
   centos-59-x64:
     roles:
       - master
-    platform: centos-59-x64
+    platform: el-5-x86_64
     box : centos-59-x64-vbox4210-nocm
     box_url : http://puppet-vagrant-boxes.puppetlabs.com/centos-59-x64-vbox4210-nocm.box
     hypervisor : vagrant
@@ -15,7 +15,7 @@ HOSTS:
   centos-64-x64:
     roles:
       - master
-    platform: centos-64-x64
+    platform: el-6-x86_64
     box : centos-64-x64-vbox4210-nocm
     box_url : http://puppet-vagrant-boxes.puppetlabs.com/centos-64-x64-vbox4210-nocm.box
     hypervisor : vagrant
@@ -26,7 +26,7 @@ HOSTS:
   debian-607-x64:
     roles:
       - master
-    platform: debian-607-x64
+    platform: debian-6-amd64
     box : debian-607-x64-vbox4210-nocm
     box_url : http://puppet-vagrant-boxes.puppetlabs.com/debian-607-x64-vbox4210-nocm.box
     hypervisor : vagrant
@@ -37,7 +37,7 @@ HOSTS:
   debian-70rc1-x64:
     roles:
       - master
-    platform: debian-70rc1-x64
+    platform: debian-7-amd64
     box : debian-70rc1-x64-vbox4210-nocm
     box_url : http://puppet-vagrant-boxes.puppetlabs.com/debian-70rc1-x64-vbox4210-nocm.box
     hypervisor : vagrant
@@ -48,7 +48,7 @@ HOSTS:
   fedora-18-x64:
     roles:
       - master
-    platform: fedora-18-x64
+    platform: fedora-18-x86_64
     box : fedora-18-x64-vbox4210-nocm
     box_url : http://puppet-vagrant-boxes.puppetlabs.com/fedora-18-x64-vbox4210-nocm.box
     hypervisor : vagrant
@@ -59,7 +59,7 @@ HOSTS:
   sles-11sp1-x64:
     roles:
       - master
-    platform: sles-11sp1-x64
+    platform: sles-11-x86_64
     box : sles-11sp1-x64-vbox4210-nocm
     box_url : http://puppet-vagrant-boxes.puppetlabs.com/sles-11sp1-x64-vbox4210-nocm.box
     hypervisor : vagrant
@@ -70,7 +70,7 @@ HOSTS:
   ubuntu-server-10044-x64:
     roles:
       - master
-    platform: ubuntu-server-10044-x64
+    platform: ubuntu-10.04-amd64
     box : ubuntu-server-10044-x64-vbox4210-nocm
     box_url : http://puppet-vagrant-boxes.puppetlabs.com/ubuntu-server-10044-x64-vbox4210-nocm.box
     hypervisor : vagrant
@@ -81,7 +81,7 @@ HOSTS:
   ubuntu-server-12042-x64:
     roles:
       - master
-    platform: ubuntu-server-12042-x64
+    platform: ubuntu-12.04-amd64
     box : ubuntu-server-12042-x64-vbox4210-nocm
     box_url : http://puppet-vagrant-boxes.puppetlabs.com/ubuntu-server-12042-x64-vbox4210-nocm.box
     hypervisor : vagrant
