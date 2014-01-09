@@ -2,4 +2,5 @@
 
 * [How To Beaker](https://github.com/puppetlabs/beaker/wiki/How-To-Beaker)
 * [How to Write a Beaker Test for a Module](https://github.com/puppetlabs/beaker/wiki/How-to-Write-a-Beaker-Test-for-a-Module)
+* [File a Beaker Bug](https://github.com/puppetlabs/beaker/wiki/File-a-Beaker-Bug)
 
