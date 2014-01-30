@@ -13,7 +13,7 @@
 
 `RS_SETFILE` - set to the full path to a node file be used during testing (be sure to include full path and file extensions, beaker-rspec will use this path without editing/altering it in any way)
 
-`RS_DESTROY` - set to 'no' to preserve test boxes after testing
+`RS_DESTROY` - set to 'no' to preserve test boxes after testing, set to 'onpass' to only destroy is tests pass
 
 `RS_PROVISION` - set to 'no' to skip provisioning boxes before testing, will then assume that boxes are already provisioned and reachable
 Typical Workflow
