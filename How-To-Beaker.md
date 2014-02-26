@@ -1,4 +1,3 @@
-#Beaker!
 ##The Overview
 [Overview](https://github.com/puppetlabs/beaker/wiki/Overview)
 
