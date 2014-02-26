@@ -26,6 +26,15 @@ Example hosts file:
       nfs_server: none
       consoleport: 443
 
+## Host Requirements ##
+Hosts, or SUTs (Systems Under Test), must meet the following requirements:
+* The SUT will need a properly configured network, hosts will need to be able to reach each other by hostname.
+* On the SUT, you must configure passwordless SSH authentication for the root user.
+* The SUT must have the `ntpdate` binary installed
+* The SUT must have the `curl` binary installed
+* On Windows, `Cygwin` must be installed (with `curl`, `sshd`, `bash`) and the necessary windows gems (`sys-admin`, `win32-dir`, etc).
+* FOSS install: you must have `git`, `ruby`, and `rdoc` installed on your SUT. 
+
 ## Required Host Settings ##
 To properly define a host you must provide:
 
