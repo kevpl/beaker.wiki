@@ -1,0 +1,44 @@
+##Requirements
+
+* Ruby 1.8+
+
+##Installing Beaker
+###From Gem (Preferred)
+
+    $ gem install beaker
+    $ beaker --help
+
+###From Latest Git
+
+If you need the latest and greatest (and mostly likely broken/untested/no warranty) beaker code.
+
+* Uses <a href = "http://bundler.io/">bundler</a>
+
+<!-- end of list -->
+    $ git clone https://github.com/puppetlabs/beaker
+    $ cd beaker
+    $ bundle install
+    $ bundle exec beaker --help
+
+###From Latest Git, As Installed Gem
+
+If you need the latest and greatest, but prefer to work from gem instead of through bundler.
+
+    $ gem uninstall beaker
+    $ git clone https://github.com/puppetlabs/beaker
+    $ cd beaker
+    $ gem build beaker.gemspec
+    $ gem install ./beaker-*.gem
+
+###Special Case Installation
+
+The beaker gem can be built and installed in the context of the current test suite by adding the github repos as the source in the Gemspec file (see <a href = "http://bundler.io/git.html">bundler git documentation</a>).
+
+    source 'https://rubygems.org'
+    group :testing do
+      gem 'cucumber', '~> 1.3.6'
+      gem 'site_prism'
+      gem 'selenium-webdriver'
+      gem 'chromedriver2-helper'
+      gem 'beaker', :github => 'puppetlabs/beaker', :branch => 'master', :ref => 'fffe7'
+    end
