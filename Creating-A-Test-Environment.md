@@ -26,6 +26,12 @@ Example hosts file:
       nfs_server: none
       consoleport: 443
 
+##Roles, What Are They?
+Each host in a host configuration file is defined to have one or more roles.  Beaker supports the roles `master`, `agent`, `dashboard` and `database`.  These roles indicate what PE responsibilities the host will assume.  If PE is installed as part of the Beaker test execution then the roles will be honored (ie, the host defined as `master` will become the PE master node).  Other than PE installation, the roles provide short cuts to node access.  In tests you can refer to nodes by role:
+
+    on master, "echo hello"
+    on database, "echo hello"
+
 ##Vagrant Support
 Currently, we provide a suite of pre-built, publicly available vagrant boxes for use in constructing tests: <a href = "http://puppet-vagrant-boxes.puppetlabs.com/">Puppet Labs Vagrant Boxes</a>.  You can use these boxes easily by pulling one of our [Example Vagrant Hosts Files](https://github.com/puppetlabs/beaker/wiki/Example-Vagrant-Hosts-Files).
 
