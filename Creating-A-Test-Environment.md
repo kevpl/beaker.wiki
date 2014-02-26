@@ -1,5 +1,3 @@
-##Creating a Test Environment
-
 Hosts/Nodes/SUTs are defined in the --hosts (--config) file in Yaml format.  This file defines each node in the test configuration, including whatever hypervisor is used to control that particular node, the version of PE to install on the node and the directory in which the PE installation packages can be found.
 
 Example hosts file:
