@@ -15,3 +15,7 @@
 ##The Beaker DSL API
 
 [The Beaker DSL API](https://github.com/puppetlabs/beaker/wiki/The-Beaker-DSL-API)
+
+##Let's Write a Test!
+
+[Let's Write a Test!](https://github.com/puppetlabs/beaker/wiki/Let%27s-Write-a-Test!)
