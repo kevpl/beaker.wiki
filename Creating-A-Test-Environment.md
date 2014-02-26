@@ -1,4 +1,4 @@
-Hosts/Nodes/SUTs are defined in the --hosts (--config) file in Yaml format.  This file defines each node in the test configuration, including whatever hypervisor is used to control that particular node, the version of PE to install on the node and the directory in which the PE installation packages can be found.
+Hosts/Nodes/SUTs are defined in the --hosts (--config) file in Yaml format.  This file defines each node in the test configuration.
 
 Example hosts file:
 
@@ -26,15 +26,195 @@ Example hosts file:
       nfs_server: none
       consoleport: 443
 
+## Required Host Settings ##
+To properly define a host you must provide:
+
+* name
+  * The string identifying this host
+* platform
+  * One of the Beaker supported platforms
+
+## Optional Host Settings ##
+Additionaly, Beaker supports the following host options:
+
+* ip
+  * the IP address of the SUT
+* hypervisor
+  * one of `solaris`, `blimpy`, `vsphere`, `fusion`, `aix`, `vcloud` or `vagrant`
+  * additional settings may be required depending on the selected hypervisor (ie, template, box, box_url, etc).  Check the documentation below for your hypervisor for details  
+* snapshot
+  * the name of the snapshot to revert to before testing
+* roles
+  * the 'job' of this host, an array of `master`, `agent`, `frictionless`, `dashboard`, `database`, `default` or any user-defined string
+* pe_dir
+  * the directory where PE builds are located, may be local directory or a URL
+* pe_ver
+  * the version number of PE to install
+
+## Supported Platforms ##
+Beaker depends upon each host in the configuration file having a platform type that is correctly formatted and supported.  The platform is used to determine how various operations are carried out internally (such as installing packages using the correct package manager for the given operating system).
+
+The platform's format is `/^OSFAMILY-VERSION-ARCH.*$/` where `OSFAMILY` is one of:
+
+* centos
+* fedora
+* debian
+* oracle
+* redhat
+* scientific
+* sles
+* ubuntu
+* windows
+* solaris
+* aix
+* el
+
+`VERSION`'s format is not enforced, but should reflect the `OSFAMILY` selected (ie, ubuntu-1204-i386-master, scientific-6-i386-agent, etc).  `ARCH`'s format is also not enforced, but should be appropriate to the `OSFAMILY` selected (ie, ubuntu-1204-i386-master, sles-11-x86_64-master, debian-7-amd64-master, etc).
+
 ##Roles, What Are They?
-Each host in a host configuration file is defined to have one or more roles.  Beaker supports the roles `master`, `agent`, `dashboard` and `database`.  These roles indicate what PE responsibilities the host will assume.  If PE is installed as part of the Beaker test execution then the roles will be honored (ie, the host defined as `master` will become the PE master node).  Other than PE installation, the roles provide short cuts to node access.  In tests you can refer to nodes by role:
+Each host in a host configuration file is defined to have one or more roles.  Beaker supports the roles `master`, `agent`, `frictionless`, `dashboard` and `database`.  These roles indicate what PE responsibilities the host will assume.  If PE is installed as part of the Beaker test execution then the roles will be honored (ie, the host defined as `master` will become the PE master node).  Other than PE installation, the roles provide short cuts to node access.  In tests you can refer to nodes by role:
 
     on master, "echo hello"
     on database, "echo hello"
 
-##Vagrant Support
-Currently, we provide a suite of pre-built, publicly available vagrant boxes for use in constructing tests: <a href = "http://puppet-vagrant-boxes.puppetlabs.com/">Puppet Labs Vagrant Boxes</a>.  You can use these boxes easily by pulling one of our [Example Vagrant Hosts Files](https://github.com/puppetlabs/beaker/wiki/Example-Vagrant-Hosts-Files).
+## VMWare Fusion support ##
+Pre-requisite: Fission gem installed and configured, including a `~/.fissionrc`
+that points to the `vmrun` executable and where virtual machines can be found.
+  Example `.fissionrc` file (it's YAML):
 
-##Other Hypervisors
+    vm_dir: "/Directory/containing/my/.vmwarevm/files/"
+    vmrun_bin: "/Applications/VMware Fusion.app/Contents/Library/vmrun"
 
-Beaker also supports a variety of other hypervisors (fusion, vsphere, vcloud, ...) as described in the [README](https://github.com/puppetlabs/beaker/blob/master/README.md).  We do not currently provide any publicly available boxes used with other hypervisors.
+You can then use the following arguments in the node configuration:
+- `hypervisor: fusion` tells us to enable this feature for this host. This is required.
+- `snapshot: <name>`, where <name> is the snapshot name to revert to.  This is required.
+
+We'll try and match up the hostname with a VM of the same name. Note that the VM is expected to be pre-configured for running acceptance tests; it should have all the right prerequisite libraries, password-less SSH access for root, etc.
+
+There are a few additional options available in your configuration file. Each host
+section can now use:
+
+- `vmname`: This is useful if the hostname of the VM doesn't match the name of
+  the `.vmwarevm` file on disk. The alias should be something fission can load.
+
+
+Example:
+
+    HOSTS:
+      pe-debian6:
+        roles:
+          - master
+          - agent
+        platform: debian-6-i386
+        vmname: super-awesome-vm-name
+        hypervisor: fusion
+        snapshot: acceptance-testing-5
+
+Diagnostics:
+
+When using `hypervisor fusion`, we'll log all the available VM names and for each
+host we'll log all the available snapshot names.
+
+## EC2 Support ##
+Pre-requisite: Blimpy gem installed and .fog file correctly configured with your credentials.
+
+hypervisor: blimpy
+
+Currently, there is limited support EC2 nodes; we are adding support for new platforms shortly.
+
+AMIs are built for PE based installs on:
+  - Enterprize Linux 6, 64 and 32 bit
+  - Enterprize Linux 5, 32 bit
+  - Ubuntu 10.04, 32 bit
+
+Systest will automagically provision EC2 nodes, provided the 'platform:' section of your config file lists a supported platform type: ubuntu-10.04-i386, el-6-x86_64, el-6-i386, el-5-i386.
+
+## Solaris Support ##
+
+Used with `hypervisor: solaris`, the harness can connect to a Solaris host via SSH and revert zone snapshots.
+
+Example .fog file:
+
+    :default:
+      :solaris_hypervisor_server: solaris.example.com
+      :solaris_hypervisor_username: harness
+      :solaris_hypervisor_keyfile: /home/jenkins/.ssh/id_rsa-harness
+      :solaris_hypervisor_vmpath: rpool/zoneds
+      :solaris_hypervisor_snappaths:
+        - rpool/ROOT/solaris
+
+## vSphere Support ##
+
+The harness can use vms and snapshots that live within vSphere as well.
+To do this create a `~/.fog` file with your vSphere credentials:
+
+Example:
+
+    :default:
+      :vsphere_server: 'vsphere.example.com'
+      :vsphere_username: 'joe'
+      :vsphere_password: 'MyP@$$w0rd'
+
+
+These follow the conventions used by Cloud Provisioner and Fog.
+
+There are two possible `hypervisor` hypervisor-types to use for vSphere testing, `vsphere` and `vcloud`.
+
+### `hypervisor: vsphere`
+This option locates an existing static VM, optionally reverts it to a pre-existing snapshot, and runs tests on it.
+
+### `hypervisor: vcloud`
+This option clones a new VM from a pre-existing template, runs tests on the newly-provisioned clone, then deletes the clone once testing completes.
+
+The `vcloud` option requires a slightly-modified test configuration file, specifying both the target template as well as three additional parameters in the 'CONFIG' section ('datastore', 'resourcepool', and 'folder').
+
+    HOSTS:
+      master-vm:
+        roles:
+          - master
+          - agent
+          - dashboard
+        platform: ubuntu-10.04-amd64
+        template: ubuntu-1004-x86_64
+        hypervisor: vcloud
+      agent-vm:
+        roles:
+          - agent
+        platform: ubuntu-10.04-i386
+        template: ubuntu-1004-i386
+        hypervisor: vcloud
+    CONFIG:
+      consoleport: 443
+      datastore: instance0
+      resourcepool: Delivery/Quality Assurance/FOSS/Dynamic
+      folder: delivery/Quality Assurance/FOSS/Dynamic
+
+
+## Vagrant support ##
+For testing against local Vagrant boxes.  As a prerequisite the Vagrant package (greater than 1.1) needs to installed - see <a href = "http://downloads.vagrantup.com/">downloads.vagrantup.com</a> for downloads.
+
+Currently, we provide a suite of pre-built, publicly available vagrant boxes for use in constructing tests: <a href = "http://puppet-vagrant-boxes.puppetlabs.com/">Puppet Labs Vagrant Boxes</a>.  You can use these boxes easily by pulling one of our [Example Vagrant Hosts Files](https://github.com/puppetlabs/beaker/wiki/Example-Vagrant-Hosts-Files).  
+
+The vm is identified by `box` or `box_url` in the config file.  No snapshot name is required as the vm is reverted back to original state post testing using `vagrant destroy --force`.
+
+    HOSTS:
+      ubuntu-10-04-4-x64:
+        roles:
+          - master
+          - agent
+          - dashboard
+          - cloudpro
+        platform: ubuntu-10.04.4-x64
+        hypervisor: vagrant
+        box: ubuntu-server-10044-x64-vbox4210
+        box_url: http://puppet-vagrant-boxes.puppetlabs.com/ubuntu-server-10044-x64-vbox4210.box
+    CONFIG:
+      nfs_server: none
+      consoleport: 443
+
+VagrantFiles are created per host configuration file.  They can be found in the `.vagrant/beaker_vagrant_files` directory of the current working directory in a subdirectory named after the host configuration file.
+
+    > beaker --hosts sample.cfg
+    > cd .vagrant/beaker_vagrant_files; ls
+    sample.cfg
+    > cd sample.c
