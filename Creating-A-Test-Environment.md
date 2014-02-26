@@ -2,8 +2,6 @@
 
 Hosts/Nodes/SUTs are defined in the --hosts (--config) file in Yaml format.  This file defines each node in the test configuration, including whatever hypervisor is used to control that particular node, the version of PE to install on the node and the directory in which the PE installation packages can be found.
 
-Currently, we provide a suite of pre-built vagrant boxes for use in constructing tests: <a href = "http://puppet-vagrant-boxes.puppetlabs.com/">Puppet Labs Vagrant Boxes</a>.
-
 Example hosts file:
 
     HOSTS:
@@ -30,4 +28,9 @@ Example hosts file:
       nfs_server: none
       consoleport: 443
 
-Beaker also supports a variety of other hypervisors (fusion, vsphere, vcloud, ...) as described in the [README](https://github.com/puppetlabs/beaker/blob/master/README.md).
+##Vagrant Support
+Currently, we provide a suite of pre-built, publicly available vagrant boxes for use in constructing tests: <a href = "http://puppet-vagrant-boxes.puppetlabs.com/">Puppet Labs Vagrant Boxes</a>.  You can use these boxes easily by pulling one of our [Example Vagrant Hosts Files](https://github.com/puppetlabs/beaker/wiki/Example-Vagrant-Hosts-Files).
+
+##Other Hypervisors
+
+Beaker also supports a variety of other hypervisors (fusion, vsphere, vcloud, ...) as described in the [README](https://github.com/puppetlabs/beaker/blob/master/README.md).  We do not currently provide any publicly available boxes used with other hypervisors.
