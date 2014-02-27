@@ -2,6 +2,25 @@ Beaker is documented using <a href = "http://yardoc.org/">Yard</a>, and is brows
 
 ##Highlighted DSL Functions With Examples
 
+* [test_name, step](#test_name--step-identifying-a-test-and-a-test-step)
+* [confine](#confine-running-tests-only-on-specific-platforms)
+* [options](#options-accessing-all-current-beaker-settings)
+* [on](#on-running-commands-on-your-suts)
+* [install_pe](#install_pe-installing-pe)
+* [upgrade_pe](#upgrade_pe-upgrading-pe)
+* [puppet, facter, hiera](#puppet-facter--hiera-using-puppetfacterhiera)
+* [scp_to](#scp_to-move-files-to-the-suts)
+* [scp_from](#scp_from-move-files-from-the-suts)
+* [create_remote_file](#create_remote_file-create-a-file-on-a-sut-from-a-provided-string)
+* [run_script_on](#run_script_on-run-a-local-script-on-a-sut)
+* [apply_manifest_on](#apply_manifest_on-use-the-provided-puppet-manifest-on-the-suts)
+* [check_for_package](#check_for_package-determining-if-a-package-in-installed-on-a-sut)
+* [install_package](#install-a-package-on-a-sut)
+* [upgrade_package](#upgrade_package-upgrade-a-package-on-a-sut)
+* [fact_on](#fact_on-retrieve-a-fact-from-a-sut)
+* [shell, run_script, apply_manifest - using the default host](#shell-run_script-apply_manifest-fact-etc-using-the-defaut-host)
+
+
 ###test_name & step: Identifying a Test and a Test Step
 
 Beaker considers a single Ruby (.rb) file to be a test.  Each test should begin with a `test_name` that will be used to identify the test in the Beaker logs:
