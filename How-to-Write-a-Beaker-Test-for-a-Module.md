@@ -9,25 +9,27 @@
 ##beaker-rspec Details
 ###Supported ENV variables
 
-`RS_SET` - set to the name of the node file to be used during testing (exclude .yml file extension, it will be added by beaker-rspec), assumed to be in module's spec/acceptance/nodesets directory
+`BEAKER_debug` - turn on extended debug logging
 
-`RS_SETFILE` - set to the full path to a node file be used during testing (be sure to include full path and file extensions, beaker-rspec will use this path without editing/altering it in any way)
+`BEAKER_set` - set to the name of the node file to be used during testing (exclude .yml file extension, it will be added by beaker-rspec), assumed to be in module's spec/acceptance/nodesets directory
 
-`RS_DESTROY` - set to `no` to preserve test boxes after testing, set to `onpass` to destroy only if tests pass
+`BEAKER_setfile` - set to the full path to a node file be used during testing (be sure to include full path and file extensions, beaker-rspec will use this path without editing/altering it in any way)
 
-`RS_PROVISION` - set to `no` to skip provisioning boxes before testing, will then assume that boxes are already provisioned and reachable
+`BEAKER_destroy` - set to `no` to preserve test boxes after testing, set to `onpass` to destroy only if tests pass
+
+`BEAKER_provision` - set to `no` to skip provisioning boxes before testing, will then assume that boxes are already provisioned and reachable
 Typical Workflow
 
-1. Run tests with `RS_DESTROY=no`, no setting for `RS_PROVISION`
+1. Run tests with `BEAKER_destroy=no`, no setting for `BEAKER_provision`
   * beaker-rspec will use spec/acceptance/nodesets/default.yml node file
   * boxes will be newly provisioned
   * boxes will be preserved post-testing
-* Run tests with `RS_DESTROY=no` and `RS_PROVISION=no`
+* Run tests with `BEAKER_destroy=no` and `BEAKER_provision=no`
   * beaker-rspec will use spec/acceptance/nodesets/default.yml node file
   * boxes will be re-used from previous run
   * boxes will be preserved post-testing
 * Nodes become corrupted with too many test runs/bad data and need to be refreshed then GOTO step 1
-* Testing is complete and you want to clean up, run once more with `RS_DESTROY` unset
+* Testing is complete and you want to clean up, run once more with `BEAKER_destroy` unset
   * you can also:
   
         cd .vagrant/beaker_vagrant_files/default.yml ; vagrant destroy --force
