@@ -92,7 +92,7 @@ Add "gem 'beaker-rspec', :require => false" under "group :development, :test do"
 
 ###Create node files
 
-These files indicate the nodes (or hosts) that the tests will be run on.  By default, any node file called `default.yml` will be used.  You can override this using the `RSPEC_SET` environment variable to indicate an alternate file.  Do not provide full path or the '.yml' file extension to `RSPEC_SET`, it is assumed to be located in 'spec/acceptance/nodesets/${NAME}.yml' by beaker-rspec.
+These files indicate the nodes (or hosts) that the tests will be run on.  By default, any node file called `default.yml` will be used.  You can override this using the `BEAKER_set` environment variable to indicate an alternate file.  Do not provide full path or the '.yml' file extension to `BEAKER_Set`, it is assumed to be located in 'spec/acceptance/nodesets/${NAME}.yml' by beaker-rspec.
 
 Nodes are pulled from <a href = "http://puppet-vagrant-boxes.puppetlabs.com/">Puppet Labs Vagrant Boxes</a>.
 
