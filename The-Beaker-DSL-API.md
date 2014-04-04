@@ -1,4 +1,4 @@
-Beaker is documented using <a href = "http://yardoc.org/">Yard</a>, and is browsable here: <a href = "http://rdoc.info/github/puppetlabs/beaker/master/frames">Beaker API</a>.
+Beaker is documented using <a href = "http://yardoc.org/">Yard</a>, and is browsable here: <a href = "http://rdoc.info/github/puppetlabs/beaker/master/Beaker/DSL">Beaker DSL API</a>.
 
 ##Highlighted DSL Functions With Examples
 
