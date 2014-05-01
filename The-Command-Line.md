@@ -1,10 +1,10 @@
 * Using the gem
     
-        $ beaker --debug --config sample.cfg --tests test.rb
+        $ beaker --log-level debug --hosts sample.cfg --tests test.rb
 
 * Using latest git
 
-        $ bundle exec beaker --debug --config sample.cfg --tests test.rb
+        $ bundle exec beaker --log-level debug --hosts sample.cfg --tests test.rb
 
 ##Useful options
 * `-h, --hosts FILE `, the hosts that you are going to be testing with
