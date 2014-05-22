@@ -10,18 +10,18 @@ Example hosts file:
           - dashboard
           - database
         platform: ubuntu-10.04-amd64
-        hypervisor : vagrant
+        hypervisor: vagrant
         box: ubuntu-server-10044-x64-vbox4210
-        box_url : http://puppet-vagrant-boxes.puppetlabs.com/ubuntu-server-10044-x64-vbox4210.box
-        ip : 192.168.20.20
+        box_url: http://puppet-vagrant-boxes.puppetlabs.com/ubuntu-server-10044-x64-vbox4210.box
+        ip: 192.168.20.20
       ubuntu-10-04-4-x64-agent:
         roles:
           - agent
         platform: ubuntu-10.04-amd64
-        hypervisor : vagrant
+        hypervisor: vagrant
         box: ubuntu-server-10044-x64-vbox4210
-        box_url : http://puppet-vagrant-boxes.puppetlabs.com/ubuntu-server-10044-x64-vbox4210.box
-       ip : 192.168.21.21
+        box_url: http://puppet-vagrant-boxes.puppetlabs.com/ubuntu-server-10044-x64-vbox4210.box
+       ip: 192.168.21.21
     CONFIG:
       nfs_server: none
       consoleport: 443
@@ -264,10 +264,10 @@ Example hosts file:
     CONFIG:
       nfs_server: none
       consoleport: 443
-      gce_project : google-compute-project-name
-      gce_keyfile : /path/to/*****-privatekey.p12
+      gce_project: google-compute-project-name
+      gce_keyfile: /path/to/*****-privatekey.p12
       gce_password: notasecret
-      gce_email : *********@developer.gserviceaccount.com
+      gce_email: *********@developer.gserviceaccount.com
       
 Google Compute cloud instances and disks are deleted after test runs, but it is up to the owner of the Google Compute Engine project to ensure that any zombie instances/disks are properly removed should Beaker fail during cleanup.
 
