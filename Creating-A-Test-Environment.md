@@ -21,7 +21,7 @@ Example hosts file:
         hypervisor: vagrant
         box: ubuntu-server-10044-x64-vbox4210
         box_url: http://puppet-vagrant-boxes.puppetlabs.com/ubuntu-server-10044-x64-vbox4210.box
-       ip: 192.168.21.21
+        ip: 192.168.21.21
     CONFIG:
       nfs_server: none
       consoleport: 443
@@ -30,8 +30,8 @@ Example hosts file:
 Hosts, or SUTs (Systems Under Test), must meet the following requirements:
 * The SUT will need a properly configured network, hosts will need to be able to reach each other by hostname.
 * On the SUT, you must configure passwordless SSH authentication for the root user.
-* The SUT must have the `ntpdate` binary installed
-* The SUT must have the `curl` binary installed
+* The SUT must have the `ntpdate` binary installed.
+* The SUT must have the `curl` binary installed.
 * On Windows, `Cygwin` must be installed (with `curl`, `sshd`, `bash`) and the necessary windows gems (`sys-admin`, `win32-dir`, etc).
 * FOSS install: you must have `git`, `ruby`, and `rdoc` installed on your SUT. 
 
@@ -39,26 +39,26 @@ Hosts, or SUTs (Systems Under Test), must meet the following requirements:
 To properly define a host you must provide:
 
 * name
-  * The string identifying this host
+  * The string identifying this host.
 * platform
-  * One of the Beaker supported platforms
+  * One of the Beaker supported platforms.
 
 ## Optional Host Settings ##
 Additionaly, Beaker supports the following host options:
 
 * ip
-  * the IP address of the SUT
+  * The IP address of the SUT.
 * hypervisor
-  * one of `solaris`, `blimpy`, `vsphere`, `fusion`, `aix`, `vcloud` or `vagrant`
-  * additional settings may be required depending on the selected hypervisor (ie, template, box, box_url, etc).  Check the documentation below for your hypervisor for details  
+  * One of `solaris`, `blimpy`, `vsphere`, `fusion`, `aix`, `vcloud` or `vagrant`.
+  * Additional settings may be required depending on the selected hypervisor (ie, template, box, box_url, etc).  Check the documentation below for your hypervisor for details.
 * snapshot
-  * the name of the snapshot to revert to before testing
+  * The name of the snapshot to revert to before testing.
 * roles
-  * the 'job' of this host, an array of `master`, `agent`, `frictionless`, `dashboard`, `database`, `default` or any user-defined string
+  * The 'job' of this host, an array of `master`, `agent`, `frictionless`, `dashboard`, `database`, `default` or any user-defined string.
 * pe_dir
-  * the directory where PE builds are located, may be local directory or a URL
+  * The directory where PE builds are located, may be local directory or a URL.
 * pe_ver
-  * the version number of PE to install
+  * The version number of PE to install.
 
 ## Supported Platforms ##
 Beaker depends upon each host in the configuration file having a platform type that is correctly formatted and supported.  The platform is used to determine how various operations are carried out internally (such as installing packages using the correct package manager for the given operating system).
@@ -80,7 +80,7 @@ The platform's format is `/^OSFAMILY-VERSION-ARCH.*$/` where `OSFAMILY` is one o
 
 `VERSION`'s format is not enforced, but should reflect the `OSFAMILY` selected (ie, ubuntu-1204-i386-master, scientific-6-i386-agent, etc).  `ARCH`'s format is also not enforced, but should be appropriate to the `OSFAMILY` selected (ie, ubuntu-1204-i386-master, sles-11-x86_64-master, debian-7-amd64-master, etc).
 
-##Roles, What Are They?
+## Roles, What Are They? ##
 Each host in a host configuration file is defined to have one or more roles.  Beaker supports the roles `master`, `agent`, `frictionless`, `dashboard` and `database`.  These roles indicate what PE responsibilities the host will assume.  If PE is installed as part of the Beaker test execution then the roles will be honored (ie, the host defined as `master` will become the PE master node).  Other than PE installation, the roles provide short cuts to node access.  In tests you can refer to nodes by role:
 
     on master, "echo hello"
@@ -233,12 +233,12 @@ This option provisions instances from pre-existing Google Compute Engine images.
 
 Pre-requisites:
 
-  * A Google Compute Engine project 
+  * A Google Compute Engine project.
   * An active service account to your Google Compute Engine project (<a href = "https://developers.google.com/drive/service-accounts">Service Accounts Documentation</a>), along with the following information:
-    * The service account private key file (named xxx-privatekey.p12)
-    * The service account email address (named xxx@developer.gserviceaccount.com)
-    * The service account password
-  * A passwordless ssh keypair (<a href = "http://www.linuxproblem.org/art_9.html">SSH login without password</a>, <a href = "https://developers.google.com/compute/docs/console#sshkeys">Setting up Google Compute sshKeys metadata</a>)
+    * The service account private key file (named xxx-privatekey.p12).
+    * The service account email address (named xxx@developer.gserviceaccount.com).
+    * The service account password.
+  * A passwordless ssh keypair (<a href = "http://www.linuxproblem.org/art_9.html">SSH login without password</a>, <a href = "https://developers.google.com/compute/docs/console#sshkeys">Setting up Google Compute sshKeys metadata</a>).
     * Name the pair `google-compute`
     * Place the public key in your Google Compute Engine project metadata
       * `key`: `sshKeys`
@@ -273,7 +273,8 @@ Google Compute cloud instances and disks are deleted after test runs, but it is 
 
 ## Docker Support ##
 This option allows for testing against Docker containers. 
-###Basic docker hosts file###
+
+### Basic docker hosts file ###
 The base image to use for the container is named by the image key.
 
     HOSTS:
@@ -284,7 +285,7 @@ The base image to use for the container is named by the image key.
     CONFIG: 
       type: foss
 
-###Docker hosts file, with image modification###
+### Docker hosts file, with image modification ###
 You can specify extra commands to be executed in order to modify the image with the `docker_image_commands` key.
 
     HOSTS:
@@ -298,7 +299,7 @@ You can specify extra commands to be executed in order to modify the image with 
     CONFIG: 
       type: foss
 
-###Docker hosts files, with modified start commands###
+### Docker hosts files, with modified start commands ###
 By default the docker container just runs an sshd which is adequate for 'puppet apply' style testing. You can specify a different command to start with the `docker_cmd` key. This gives you scope to run something with more service supervision baked into it, but it is is important that this command starts an sshd listening on port 22 so that beaker can drive the container.
 
     HOSTS: 
