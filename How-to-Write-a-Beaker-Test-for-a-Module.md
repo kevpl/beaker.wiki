@@ -75,7 +75,7 @@ RSpec.configure do |c|
 end
 ```
 
-Update spec_helper_acceptance.rb to reflect the module under test.  You will need to set the correct module name and add any module dependencies.  Place the file in the /spec directory (in this case puppetlabs-myself/spec)
+Update spec_helper_acceptance.rb to reflect the module under test.  You will need to set the correct module name and add any module dependencies.  Place the file in the /spec directory (in this case puppetlabs-mysql/spec)
 
 ###Install beaker-rspec
 ####From Gem (preferred)
