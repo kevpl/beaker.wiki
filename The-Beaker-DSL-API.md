@@ -133,7 +133,8 @@ Beaker provides API helper function for these programs:
 
         on master, puppet_cert("sign #{cert_name}"), :acceptable_exit_codes => [0,1,24]
         on hosts, puppet_apply('--verbose'), :stdin => manifest
-        on master, puppet_master("--configprint all | tr -d \" \"")on master, puppet_agent('--configprint ssldir')
+        on master, puppet_master("--configprint all | tr -d \" \"")
+        on master, puppet_agent('--configprint ssldir')
         on master, puppet_kick('-p 10 -t remotefile')
         on hosts, puppet_resource('user luke')
         on dashboard, puppet_doc('--outputdir /tmp/rdoc --mode rdoc /path/to/manifests)
