@@ -310,3 +310,15 @@ By default the docker container just runs an sshd which is adequate for 'puppet 
       docker_cmd: '/sbin/init' 
     CONFIG: 
       type: foss
+
+### Preserve Docker image ###
+Unless the image configuration changes you might want to keep the Docker image for multiple spec runs. Use `docker_preserve_image` option for a host.
+
+    HOSTS: 
+      ubuntu-12-10: 
+      platform: ubuntu-12.10-x64 
+      image: ubuntu:12.10 
+      hypervisor: docker 
+      docker_preserve_image: true
+    CONFIG: 
+      type: foss
