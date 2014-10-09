@@ -1,4 +1,4 @@
-Hosts/Nodes/SUTs are defined in the --hosts (--config) file in Yaml format.  This file defines each node in the test configuration.
+Hosts/Nodes/SUTs are defined in the --hosts (--config) file in Yaml format.  This file defines each node in the test configuration. The file can be saved anywhere and used with `beaker --hosts yourhost.cfg` see [The Command Line](https://github.com/puppetlabs/beaker/wiki/The-Command-Line) for more info.
 
 Example hosts file:
 
