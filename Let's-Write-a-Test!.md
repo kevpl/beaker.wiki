@@ -22,13 +22,20 @@ We prefer to install PE once and then run a set of tests, so PE installation sho
     RUBY
     $ cd ..
 
-###Restart mcollective twice
+XXX - Will beaker just pick this up? Is the setup dir magic?
+
+## Create a test file
+
+We need to create a test file to run.
+
+### Define some test commands to run
+####Restart mcollective twice
 
 Here's our magic command that restarts mcollective:
 
     restart_command = "bash -c '[[ -x /etc/init.d/pe-mcollective ]] && /etc/init.d/pe-mcollective restart'"
 
-###Check to see if more than one mcollective process is running
+####Check to see if more than one mcollective process is running
 
 Here's our magic command that throws an error if more than one mcollective process is running:
 ```
@@ -40,6 +47,7 @@ Here's the finished acceptance test.
 ```
 test_name "/etc/init.d/pe-mcollective restart check"
 
+# Don't run these tests on the following platforms
 confine :except, :platform => 'solaris'
 confine :except, :platform => 'windows'
 confine :except, :platform => 'aix'
@@ -58,3 +66,6 @@ hosts.each do |host|
   on(host, process_count_check) { assert_equal(0, exit_code) }
 end
 ```
+You can now run this with 
+
+  `beaker --host myhost.cfg --test mytest.rb`
