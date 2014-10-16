@@ -307,7 +307,7 @@ By default the docker container just runs an sshd which is adequate for 'puppet 
       platform: ubuntu-12.10-x64 
       image: ubuntu:12.10 
       hypervisor: docker 
-      docker_cmd: '/sbin/init' 
+      docker_cmd: '["/sbin/init"]' 
     CONFIG: 
       type: foss
 
