@@ -207,7 +207,7 @@ Assuming that you have puppet installed on your hosts you can apply a given pupp
 * On a single host:
 
         manifest = "file { '#{target}': source => '#{source}', ensure => present }"
-        apply_manifest_on agent, manifest
+        apply_manifest_on host, manifest
 
 * On all hosts:
 
@@ -219,7 +219,7 @@ By default, `apply_manifest_on` will always report success (an `exit_code` of 0)
 * On a single host:
 
         manifest = "file { '#{target}': source => '#{source}', ensure => present }"
-        apply_manifest_on agent, manifest, { :catch_failures => true }
+        apply_manifest_on host, manifest, { :catch_failures => true }
 
 ###check_for_package: Determining if a package in installed on a SUT
 
