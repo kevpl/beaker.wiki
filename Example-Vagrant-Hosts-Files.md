@@ -1,88 +1,66 @@
-#centos-59-x64.yml
+#centos-511-x64.yml
 ```
 HOSTS:
-  centos-59-x64:
+  centos-511-x64:
     roles:
       - master
     platform: el-5-x86_64
-    box: centos-59-x64-vbox4210-nocm
-    box_url: http://puppet-vagrant-boxes.puppetlabs.com/centos-59-x64-vbox4210-nocm.box
+    box: puppetlabs/centos-5.11-64-nocm
+    box_url: https://vagrantcloud.com/puppetlabs/boxes/centos-5.11-64-nocm
     hypervisor: vagrant
 ```
-#centos-64-x64.yml
+#centos-65-x64.yml
 ```
 HOSTS:
-  centos-64-x64:
+  centos-65-x64:
     roles:
       - master
     platform: el-6-x86_64
-    box: centos-64-x64-vbox4210-nocm
-    box_url: http://puppet-vagrant-boxes.puppetlabs.com/centos-64-x64-vbox4210-nocm.box
+    box: puppetlabs/centos-6.5-64-nocm
+    box_url: https://vagrantcloud.com/puppetlabs/boxes/centos-6.5-64-nocm
     hypervisor: vagrant
 ```
-#debian-607-x64.yml
+#debian-609-x64.yml
 ```
 HOSTS:
-  debian-607-x64:
+  debian-609-x64:
     roles:
       - master
     platform: debian-6-amd64
-    box: debian-607-x64-vbox4210-nocm
-    box_url: http://puppet-vagrant-boxes.puppetlabs.com/debian-607-x64-vbox4210-nocm.box
+    box: puppetlabs/debian-6.0.9-64-nocm
+    box_url: https://vagrantcloud.com/puppetlabs/boxes/debian-6.0.9-64-nocm
     hypervisor: vagrant
 ```
-#debian-70rc1-x64.yml 
+#debian-76-x64.yml 
 ```
 HOSTS:
-  debian-70rc1-x64:
+  debian-76-x64:
     roles:
       - master
     platform: debian-7-amd64
-    box: debian-70rc1-x64-vbox4210-nocm
-    box_url: http://puppet-vagrant-boxes.puppetlabs.com/debian-70rc1-x64-vbox4210-nocm.box
+    box: puppetlabs/debian-7.6-64-nocm
+    box_url: https://vagrantcloud.com/puppetlabs/boxes/debian-7.6-64-nocm
     hypervisor: vagrant
 ```
-#fedora-18-x64.yml
+#ubuntu-server-1204-x64.yml 
 ```
 HOSTS:
-  fedora-18-x64:
+  ubuntu-server-1204-x64:
     roles:
       - master
-    platform: fedora-18-x86_64
-    box: fedora-18-x64-vbox4210-nocm
-    box_url: http://puppet-vagrant-boxes.puppetlabs.com/fedora-18-x64-vbox4210-nocm.box
+    platform: ubuntu-1204-amd64
+    box: puppetlabs/ubuntu-12.04-64-nocm
+    box_url: https://vagrantcloud.com/puppetlabs/boxes/ubuntu-12.04-64-nocm
     hypervisor: vagrant
 ```
-#sles-11sp1-x64.yml
+#ubuntu-server-1404-x64.yml 
 ```
 HOSTS:
-  sles-11sp1-x64:
-    roles:
-      - master
-    platform: sles-11-x86_64
-    box: sles-11sp1-x64-vbox4210-nocm
-    box_url: http://puppet-vagrant-boxes.puppetlabs.com/sles-11sp1-x64-vbox4210-nocm.box
-    hypervisor: vagrant
-```
-#ubuntu-server-10044-x64.yml 
-```
-HOSTS:
-  ubuntu-server-10044-x64:
-    roles:
-      - master
-    platform: ubuntu-10.04-amd64
-    box: ubuntu-server-10044-x64-vbox4210-nocm
-    box_url: http://puppet-vagrant-boxes.puppetlabs.com/ubuntu-server-10044-x64-vbox4210-nocm.box
-    hypervisor: vagrant
-```
-#ubuntu-server-12042-x64.yml 
-```
-HOSTS:
-  ubuntu-server-12042-x64:
+  ubuntu-server-1404-x64:
     roles:
       - master
     platform: ubuntu-12.04-amd64
-    box: ubuntu-server-12042-x64-vbox4210-nocm
-    box_url: http://puppet-vagrant-boxes.puppetlabs.com/ubuntu-server-12042-x64-vbox4210-nocm.box
+    box: puppetlabs/ubuntu-14.04-64-nocm
+    box_url: https://vagrantcloud.com/puppetlabs/boxes/ubuntu-14.04-64-nocm
     hypervisor: vagrant
 ```
