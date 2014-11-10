@@ -3,24 +3,24 @@ Hosts/Nodes/SUTs are defined in the --hosts (--config) file in Yaml format.  Thi
 Example hosts file:
 
     HOSTS:
-      ubuntu-10-04-4-x64-master:
+      ubuntu-1404-x64-master:
         roles:
           - master
           - agent
           - dashboard
           - database
-        platform: ubuntu-10.04-amd64
+        platform: ubuntu-1404-x86_64
         hypervisor: vagrant
-        box: ubuntu-server-10044-x64-vbox4210
-        box_url: http://puppet-vagrant-boxes.puppetlabs.com/ubuntu-server-10044-x64-vbox4210.box
+        box: puppetlabs/ubuntu-14.04-64-nocm
+        box_url: https://vagrantcloud.com/puppetlabs/boxes/ubuntu-14.04-64-nocm
         ip: 192.168.20.20
-      ubuntu-10-04-4-x64-agent:
+      ubuntu-1404-x64-agent:
         roles:
           - agent
-        platform: ubuntu-10.04-amd64
+        platform: ubuntu-1404-x86_64
         hypervisor: vagrant
-        box: ubuntu-server-10044-x64-vbox4210
-        box_url: http://puppet-vagrant-boxes.puppetlabs.com/ubuntu-server-10044-x64-vbox4210.box
+        box: puppetlabs/ubuntu-14.04-64-nocm
+        box_url: https://vagrantcloud.com/puppetlabs/boxes/ubuntu-14.04-64-nocm
         ip: 192.168.21.21
     CONFIG:
       nfs_server: none
@@ -202,21 +202,21 @@ The `vcloud` option requires a slightly-modified test configuration file, specif
 ## Vagrant support ##
 For testing against local Vagrant boxes.  As a prerequisite the Vagrant package (greater than 1.1) needs to installed - see <a href = "http://downloads.vagrantup.com/">downloads.vagrantup.com</a> for downloads.
 
-Currently, we provide a suite of pre-built, publicly available vagrant boxes for use in constructing tests: <a href = "http://puppet-vagrant-boxes.puppetlabs.com/">Puppet Labs Vagrant Boxes</a>.  You can use these boxes easily by pulling one of our [Example Vagrant Hosts Files](https://github.com/puppetlabs/beaker/wiki/Example-Vagrant-Hosts-Files).  
+Currently, we provide a suite of pre-built, publicly available vagrant boxes for use in constructing tests: <a href = "https://vagrantcloud.com/puppetlabs/">Puppet Labs Vagrant Boxes</a>.  You can use these boxes easily by pulling one of our [Example Vagrant Hosts Files](https://github.com/puppetlabs/beaker/wiki/Example-Vagrant-Hosts-Files).  
 
 The vm is identified by `box` or `box_url` in the config file.  No snapshot name is required as the vm is reverted back to original state post testing using `vagrant destroy --force`.
 
     HOSTS:
-      ubuntu-10-04-4-x64:
+      ubuntu-1404-x64:
         roles:
           - master
           - agent
           - dashboard
           - cloudpro
-        platform: ubuntu-10.04.4-x64
+        platform: ubuntu-1404-x86_64
         hypervisor: vagrant
-        box: ubuntu-server-10044-x64-vbox4210
-        box_url: http://puppet-vagrant-boxes.puppetlabs.com/ubuntu-server-10044-x64-vbox4210.box
+        box: puppetlabs/ubuntu-14.04-64-nocm
+        box_url: https://vagrantcloud.com/puppetlabs/boxes/ubuntu-14.04-64-nocm
     CONFIG:
       nfs_server: none
       consoleport: 443
