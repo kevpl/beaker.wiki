@@ -18,7 +18,7 @@ Beaker is documented using <a href = "http://yardoc.org/">Yard</a>, and is brows
 * [install_package](#install-a-package-on-a-sut)
 * [upgrade_package](#upgrade_package-upgrade-a-package-on-a-sut)
 * [fact_on](#fact_on-retrieve-a-fact-from-a-sut)
-* [shell, run_script, apply_manifest - using the default host](#shell-run_script-apply_manifest-fact-etc-using-the-defaut-host)
+* [shell, run_script, apply_manifest - using the default host](#shell-run_script-apply_manifest-fact-etc-using-the-default-host)
 
 
 ###test_name & step: Identifying a Test and a Test Step
