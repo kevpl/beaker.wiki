@@ -44,7 +44,7 @@ To properly define a host you must provide:
   * One of the Beaker supported platforms.
 
 ## Optional Host Settings ##
-Additionaly, Beaker supports the following host options:
+Additionally, Beaker supports the following host options:
 
 * ip
   * The IP address of the SUT.
@@ -132,8 +132,8 @@ hypervisor: blimpy
 Currently, there is limited support EC2 nodes; we are adding support for new platforms shortly.
 
 AMIs are built for PE based installs on:
-  - Enterprize Linux 6, 64 and 32 bit
-  - Enterprize Linux 5, 32 bit
+  - Enterprise Linux 6, 64 and 32 bit
+  - Enterprise Linux 5, 32 bit
   - Ubuntu 10.04, 32 bit
 
 Systest will automagically provision EC2 nodes, provided the 'platform:' section of your config file lists a supported platform type: ubuntu-10.04-i386, el-6-x86_64, el-6-i386, el-5-i386.
