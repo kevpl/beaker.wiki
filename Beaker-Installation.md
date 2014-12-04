@@ -8,6 +8,10 @@ On a Debian or Ubuntu system you can install these using the command
 
     sudo apt-get install ruby-dev libxml2-dev libxslt1-dev g++
 
+On an EL or Fedora system use:
+
+    sudo yum install make gcc gcc-c++ libxml2-devel libxslt-devel ruby-devel
+
 ##Installing Beaker
 ###From Gem (Preferred)
 
