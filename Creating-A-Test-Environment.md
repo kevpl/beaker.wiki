@@ -69,7 +69,7 @@ The platform's format is `/^OSFAMILY-VERSION-ARCH.*$/` where `OSFAMILY` is one o
 * fedora
 * debian
 * oracle
-* rhel
+* redhat
 * scientific
 * sles
 * ubuntu
