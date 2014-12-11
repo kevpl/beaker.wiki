@@ -253,7 +253,7 @@ A convenience method provided by Beaker to access a facter fact from a given hos
 
         os = fact_on master,'operatingsystem'
 
-###shell, run_script, apply_manifest, fact, etc: Using the 'defaut' host
+###shell, run_script, apply_manifest, fact, etc: Using the 'default' host
 
 Beaker supports the use of a `default` host.  The `default` host is either identified by the role `default` in the host configuration file, or, if not specified, the host with the role `master`.  Beaker duplicates most API helper functions to be used by the default host.  This makes it easier to write tests that deal with a single node - where it would be cumbersome to continually have to identify the only host defined.
 
