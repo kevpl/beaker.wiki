@@ -15,7 +15,7 @@ Beaker is documented using <a href = "http://yardoc.org/">Yard</a>, and is brows
 * [run_script_on](#run_script_on-run-a-local-script-on-a-sut)
 * [apply_manifest_on](#apply_manifest_on-use-the-provided-puppet-manifest-on-the-suts)
 * [check_for_package](#check_for_package-determining-if-a-package-in-installed-on-a-sut)
-* [install_package](#install-a-package-on-a-sut)
+* [install_package](#install_package-install-a-package-on-a-sut)
 * [upgrade_package](#upgrade_package-upgrade-a-package-on-a-sut)
 * [fact_on](#fact_on-retrieve-a-fact-from-a-sut)
 * [shell, run_script, apply_manifest - using the default host](#shell-run_script-apply_manifest-fact-etc-using-the-default-host)
