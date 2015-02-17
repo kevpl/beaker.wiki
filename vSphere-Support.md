@@ -1,5 +1,3 @@
-## vSphere Support ##
-
 The harness can use vms and snapshots that live within vSphere as well.
 To do this create a `~/.fog` file with your vSphere credentials:
 
