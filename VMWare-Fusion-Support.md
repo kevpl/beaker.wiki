@@ -1,4 +1,3 @@
-## VMWare Fusion support ##
 Pre-requisite: Fission gem installed and configured, including a `~/.fissionrc`
 that points to the `vmrun` executable and where virtual machines can be found.
   Example `.fissionrc` file (it's YAML):
