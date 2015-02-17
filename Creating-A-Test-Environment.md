@@ -125,9 +125,35 @@ When using `hypervisor fusion`, we'll log all the available VM names and for eac
 host we'll log all the available snapshot names.
 
 ## EC2 Support ##
-Pre-requisite: Blimpy gem installed and .fog file correctly configured with your credentials.
+Pre-requisite: .fog file correctly configured with your credentials.
 
-hypervisor: blimpy
+hypervisor: ec2
+
+Example hosts file:
+
+    HOSTS:
+      centos-5-64-1:
+        roles:
+          - master
+          - dashboard
+          - database
+          - agent
+        vmname: centos-5-x86-64-west
+        platform: el-5-x86_64
+        hypervisor: ec2
+        amisize: c1.medium
+        snapshot: pe
+      centos-5-64-1:
+        roles:
+          - agent
+        vmname: centos-5-x86-64-west
+        platform: el-5-x86_64
+        hypervisor: ec2
+        amisize: c1.medium
+        snapshot: pe
+    CONFIG:
+      nfs_server: none
+      consoleport: 443
 
 Currently, there is limited support EC2 nodes; we are adding support for new platforms shortly.
 
@@ -136,7 +162,7 @@ AMIs are built for PE based installs on:
   - Enterprise Linux 5, 32 bit
   - Ubuntu 10.04, 32 bit
 
-Systest will automagically provision EC2 nodes, provided the 'platform:' section of your config file lists a supported platform type: ubuntu-10.04-i386, el-6-x86_64, el-6-i386, el-5-i386.
+Beaker will automagically provision EC2 nodes, provided the 'platform:' section of your config file lists a supported platform type: ubuntu-10.04-i386, el-6-x86_64, el-6-i386, el-5-i386.
 
 ## Solaris Support ##
 
