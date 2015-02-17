@@ -2,6 +2,7 @@
 
 * [How to install](https://github.com/puppetlabs/beaker/wiki/Beaker-Installation)
 * [How to Beaker](https://github.com/puppetlabs/beaker/wiki/How-To-Beaker)
+* [Beaker vs. Beaker-rspec](https://github.com/puppetlabs/beaker/wiki/beaker-vs.-beaker-rspec)
 * [How to Write a Beaker Test for a Module](https://github.com/puppetlabs/beaker/wiki/How-to-Write-a-Beaker-Test-for-a-Module)
 * [File a Beaker Bug](https://github.com/puppetlabs/beaker/wiki/File-a-Beaker-Bug)
 
