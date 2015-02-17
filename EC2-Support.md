@@ -1,4 +1,3 @@
-## EC2 Support ##
 Pre-requisite: .fog file correctly configured with your credentials.
 
 hypervisor: ec2
