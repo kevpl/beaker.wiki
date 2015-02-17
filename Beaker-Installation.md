@@ -1,3 +1,7 @@
+## What's Current? 
+
+* [Latest Gem Release Notes](https://github.com/puppetlabs/beaker/blob/master/HISTORY.md#LATEST)
+
 ##Requirements
 
 * Ruby 1.9+
