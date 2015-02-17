@@ -23,6 +23,7 @@
 * [How to Write a Beaker Test for a Module Using beaker-rspec](https://github.com/puppetlabs/beaker/wiki/How-to-Write-a-Beaker-Test-for-a-Module)
 
 ## Other Resources
+* [Latest Gem Release Notes](https://github.com/puppetlabs/beaker/blob/master/HISTORY.md#LATEST)
 * [File a Beaker Bug](https://github.com/puppetlabs/beaker/wiki/File-a-Beaker-Bug)
 * [Beaker 101 talk at PDXPUG, May 2014](https://www.youtube.com/watch?v=cSyJXTYFXFg)
 * [Podcast on Beaker, May 2014](http://puppetlabs.com/podcasts/podcast-beaker-cloud-enabled-acceptance-testing-tool)
