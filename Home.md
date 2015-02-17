@@ -10,6 +10,7 @@
     * [EC2](https://github.com/puppetlabs/beaker/wiki/EC2-Support)
     * [vSphere](https://github.com/puppetlabs/beaker/wiki/vSphere-Support)
     * [Vagrant](https://github.com/puppetlabs/beaker/wiki/Vagrant-Support)
+      * [Example Vagrant Hosts Files](https://github.com/puppetlabs/beaker/wiki/Example-Vagrant-Hosts-Files)
     * [Google Compute Engine](https://github.com/puppetlabs/beaker/wiki/Google-Compute-Engine-Support)
     * [Docker Support](https://github.com/puppetlabs/beaker/wiki/Docker-Support)
     * [Openstack](https://github.com/puppetlabs/beaker/wiki/Openstack-Support)
