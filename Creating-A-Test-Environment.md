@@ -105,7 +105,7 @@ section can now use:
   the `.vmwarevm` file on disk. The alias should be something fission can load.
 
 
-Example:
+### Basic VMWare fusion hosts file ###
 
     HOSTS:
       pe-debian6:
@@ -117,7 +117,7 @@ Example:
         hypervisor: fusion
         snapshot: acceptance-testing-5
 
-Diagnostics:
+### Diagnostics ###
 
 When using `hypervisor fusion`, we'll log all the available VM names and for each
 host we'll log all the available snapshot names.
@@ -127,8 +127,12 @@ Pre-requisite: .fog file correctly configured with your credentials.
 
 hypervisor: ec2
 
-Example hosts file:
+### example .fog file ###
+    :default:
+      :aws_access_key_id: IMTHEKEYID
+      :aws_secret_access_key: IMALONGACCESSKYE
 
+### Basic ec2 hosts file ###
     HOSTS:
       centos-5-64-1:
         roles:
@@ -166,8 +170,7 @@ Beaker will automagically provision EC2 nodes, provided the 'platform:' section 
 
 Used with `hypervisor: solaris`, the harness can connect to a Solaris host via SSH and revert zone snapshots.
 
-Example .fog file:
-
+### example .fog file ###
     :default:
       :solaris_hypervisor_server: solaris.example.com
       :solaris_hypervisor_username: harness
@@ -181,7 +184,7 @@ Example .fog file:
 The harness can use vms and snapshots that live within vSphere as well.
 To do this create a `~/.fog` file with your vSphere credentials:
 
-Example:
+### example .fog file ###
 
     :default:
       :vsphere_server: 'vsphere.example.com'
@@ -201,6 +204,7 @@ This option clones a new VM from a pre-existing template, runs tests on the newl
 
 The `vcloud` option requires a slightly-modified test configuration file, specifying both the target template as well as three additional parameters in the 'CONFIG' section ('datastore', 'resourcepool', and 'folder').
 
+#### example vcloud hosts file ###
     HOSTS:
       master-vm:
         roles:
@@ -230,6 +234,7 @@ Currently, we provide a suite of pre-built, publicly available vagrant boxes for
 
 The vm is identified by `box` or `box_url` in the config file.  No snapshot name is required as the vm is reverted back to original state post testing using `vagrant destroy --force`.
 
+### example Vagrant hosts file ###
     HOSTS:
       ubuntu-1404-x64:
         roles:
@@ -270,7 +275,7 @@ Pre-requisites:
 <pre>
 google_compute:ssh-rsaAAAABCCCCCCCCCCDDDDDeeeeeeeeFFFFFFFGGGGGGGGGGGGGGGGHHHHHHHHiiiiiiiiiiiJJJJJJJJKKKKKKKKKlllllllllllllllllllMNOppppppppppppppppppQRSTUV123456789101010101101010101011010101010110/ABCDEFGHIJKLMNOP+AB user@machine.local </pre>
 
-Example hosts file:
+### example GCE hosts file###
 
     HOSTS:
       debian-7-master:
@@ -346,3 +351,41 @@ Unless the image configuration changes you might want to keep the Docker image f
       docker_preserve_image: true
     CONFIG: 
       type: foss
+
+## Openstack Support ##
+This options allows for testing against Openstack instances.
+
+Considered **EXPERIMENTAL**, may break without notice.
+
+### Basic Openstack hosts file ###
+    HOSTS:
+      centos-6-master:
+        roles:
+          - master
+          - agent
+          - database
+          - dashboard
+        platform: el-6-x86_64
+        image: centos-6-x86_64-nocm
+        flavor: m1.large
+        hypervisor: openstack
+      centos-6-agent:
+        roles:
+          - agent
+        platform: el-6-x86_64
+        image: centos-6-x86_64-nocm
+        flavor: m1.large
+        hypervisor: openstack
+    CONFIG:
+      nfs_server: none
+      consoleport: 443
+      openstack_api_key: P1as$w0rd
+      openstack_username: user
+      openstack_auth_url: http://10.10.10.10:5000/v2.0/tokens
+      openstack_tenant: testing
+      openstack_network : testing
+      openstack_keyname : nopass
+
+
+
+
