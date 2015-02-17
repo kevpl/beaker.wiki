@@ -1,6 +1,6 @@
 ##Requirements
 
-* Ruby 1.8+
+* Ruby 1.9+
 * libxml2, libxslt (needed for the [Nokogiri](http://nokogiri.org/tutorials/installing_nokogiri.html) gem)
 * g++ (needed for the [unf_ext](http://rubydoc.info/gems/unf_ext/) gem)
 
