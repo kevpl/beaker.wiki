@@ -2,6 +2,13 @@
 
 * [How to install](https://github.com/puppetlabs/beaker/wiki/Beaker-Installation)
 * [How to Beaker](https://github.com/puppetlabs/beaker/wiki/How-To-Beaker)
+ * [Overview](https://github.com/puppetlabs/beaker/wiki/Overview)
+ * [Beaker Installation](https://github.com/puppetlabs/beaker/wiki/Beaker-Installation)
+ * [Creating A Test Environment](https://github.com/puppetlabs/beaker/wiki/Creating-A-Test-Environment)
+ * [The Command Line](https://github.com/puppetlabs/beaker/wiki/The-Command-Line)
+ * [The Beaker DSL API](https://github.com/puppetlabs/beaker/wiki/The-Beaker-DSL-API)
+ * [Let's Write a Test!](https://github.com/puppetlabs/beaker/wiki/Let%27s-Write-a-Test!)
+ * [Access The Live Test Console with Pry](https://github.com/puppetlabs/beaker/wiki/Access-the-Live-Test-Console-with-Pry)
 * [Beaker vs. Beaker-rspec](https://github.com/puppetlabs/beaker/wiki/beaker-vs.-beaker-rspec)
 * [How to Write a Beaker Test for a Module](https://github.com/puppetlabs/beaker/wiki/How-to-Write-a-Beaker-Test-for-a-Module)
 * [File a Beaker Bug](https://github.com/puppetlabs/beaker/wiki/File-a-Beaker-Bug)
