@@ -6,6 +6,9 @@
 
 <a href = "http://rubydoc.info/github/puppetlabs/beaker/frames">Beaker DSL API</a>
 
+##Understand the Difference Between beaker and beaker-rspec
+[beaker vs. beaker-rspec](https://github.com/puppetlabs/beaker/wiki/beaker-vs.-beaker-rspec)
+
 ##beaker-rspec Details
 ###Supported ENV variables
 
