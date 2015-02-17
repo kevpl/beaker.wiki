@@ -65,18 +65,16 @@ Beaker depends upon each host in the configuration file having a platform type t
 
 The platform's format is `/^OSFAMILY-VERSION-ARCH.*$/` where `OSFAMILY` is one of:
 
-* centos
 * fedora
 * debian
 * oracle
-* redhat
 * scientific
 * sles
 * ubuntu
 * windows
 * solaris
 * aix
-* el
+* el (covers centos, redhat and enterprise linux)
 
 `VERSION`'s format is not enforced, but should reflect the `OSFAMILY` selected (ie, ubuntu-1204-i386-master, scientific-6-i386-agent, etc).  `ARCH`'s format is also not enforced, but should be appropriate to the `OSFAMILY` selected (ie, ubuntu-1204-i386-master, sles-11-x86_64-master, debian-7-amd64-master, etc).
 
