@@ -18,6 +18,6 @@
  * [Let's Write a Test!](https://github.com/puppetlabs/beaker/wiki/Let%27s-Write-a-Test!)
  * [Access The Live Test Console with Pry](https://github.com/puppetlabs/beaker/wiki/Access-the-Live-Test-Console-with-Pry)
 * [Beaker vs. Beaker-rspec](https://github.com/puppetlabs/beaker/wiki/beaker-vs.-beaker-rspec)
-* [How to Write a Beaker Test for a Module](https://github.com/puppetlabs/beaker/wiki/How-to-Write-a-Beaker-Test-for-a-Module)
+* [How to Write a Beaker Test for a Module Using beaker-rspec](https://github.com/puppetlabs/beaker/wiki/How-to-Write-a-Beaker-Test-for-a-Module)
 * [File a Beaker Bug](https://github.com/puppetlabs/beaker/wiki/File-a-Beaker-Bug)
 
