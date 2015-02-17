@@ -49,7 +49,7 @@ Additionally, Beaker supports the following host options:
 * ip
   * The IP address of the SUT.
 * hypervisor
-  * One of `docker`, `solaris`, `blimpy`, `vsphere`, `fusion`, `aix`, `vcloud` or `vagrant`.
+  * One of `docker`, `solaris`, `ec2`, `vsphere`, `fusion`, `aix`, `vcloud` or `vagrant`.
   * Additional settings may be required depending on the selected hypervisor (ie, template, box, box_url, etc).  Check the documentation below for your hypervisor for details.
 * snapshot
   * The name of the snapshot to revert to before testing.
