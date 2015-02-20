@@ -21,7 +21,8 @@
 `BEAKER_destroy` - set to `no` to preserve test boxes after testing, set to `onpass` to destroy only if tests pass
 
 `BEAKER_provision` - set to `no` to skip provisioning boxes before testing, will then assume that boxes are already provisioned and reachable
-Typical Workflow
+
+##Typical Workflow
 
 1. Run tests with `BEAKER_destroy=no`, no setting for `BEAKER_provision`
   * beaker-rspec will use spec/acceptance/nodesets/default.yml node file
