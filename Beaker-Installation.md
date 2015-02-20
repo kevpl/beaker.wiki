@@ -11,7 +11,7 @@
 
 On a Debian or Ubuntu system you can install these using the command
 
-    sudo apt-get install ruby-dev libxml2-dev libxslt1-dev g++
+    sudo apt-get install ruby-dev libxml2-dev libxslt1-dev g++ zlib1g-dev
 
 On an EL or Fedora system use:
 
