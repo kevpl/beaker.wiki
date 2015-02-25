@@ -17,6 +17,7 @@
     * [Solaris](https://github.com/puppetlabs/beaker/wiki/Solaris-Support)
  * [The Command Line](https://github.com/puppetlabs/beaker/wiki/The-Command-Line)
  * [The Beaker DSL API](https://github.com/puppetlabs/beaker/wiki/The-Beaker-DSL-API)
+    * [Beaker DSL on rdoc.info](http://rdoc.info/github/puppetlabs/beaker/master/Beaker/DSL)
  * [Let's Write a Test!](https://github.com/puppetlabs/beaker/wiki/Let%27s-Write-a-Test!)
  * [Access The Live Test Console with Pry](https://github.com/puppetlabs/beaker/wiki/Access-the-Live-Test-Console-with-Pry)
 * [Beaker vs. Beaker-rspec](https://github.com/puppetlabs/beaker/wiki/beaker-vs.-beaker-rspec)
