@@ -43,7 +43,7 @@ process_count_check = "bash -c '[[ $(ps auxww | grep [m]collectived | wc -l) -eq
 ```
 ###Put it all together
 
-Here's the finished acceptance test. Place it in /spec/acceptance/mytest.rb
+Here's the finished acceptance test.
 ```
 test_name "/etc/init.d/pe-mcollective restart check"
 
@@ -69,3 +69,5 @@ end
 You can now run this with 
 
   `beaker --host myhost.cfg --test mytest.rb`
+
+Next up you may want to look at the [Beaker test for a module](https://github.com/puppetlabs/beaker/wiki/How-to-Write-a-Beaker-Test-for-a-Module) page.
