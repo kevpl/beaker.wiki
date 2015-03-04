@@ -43,7 +43,7 @@ process_count_check = "bash -c '[[ $(ps auxww | grep [m]collectived | wc -l) -eq
 ```
 ###Put it all together
 
-Here's the finished acceptance test.
+Here's the finished acceptance test. Place it in /spec/acceptance/mytest.rb
 ```
 test_name "/etc/init.d/pe-mcollective restart check"
 
