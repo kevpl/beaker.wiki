@@ -294,3 +294,32 @@ Order of priority is as follows (from highest to lowest):
   1. ARGV or Provided Arguments Array
   1. Options file values
   1. Default or Preset values are given the lowest priority
+
+### Examples
+  1.  If `BEAKER_PE_DIR` environment variable then any and all `pe_dir` settings in the host file, options file and beaker defaults are ignored
+  1.  In this case, the `pe_dir` for `pe-ubuntu-lucid` will be `http://ubuntu/path`, while the `pe_dir` for `pe-centos6` will be `https://CONFIG/path`.
+```
+HOSTS:
+  pe-ubuntu-lucid:
+    roles:
+      - agent
+      - dashboard
+      - database
+      - master
+    vmname : pe-ubuntu-lucid
+    platform: ubuntu-10.04-i386
+    snapshot : clean-w-keys
+    hypervisor : fusion
+    pe_dir : http://ubuntu/path
+  pe-centos6:
+    roles:
+      - agent
+    vmname : pe-centos6
+    platform: el-6-i386
+    hypervisor : fusion
+    snapshot: clean-w-keys
+CONFIG:
+  nfs_server: none
+  consoleport: 443
+  pe_dir: https://CONFIG/path
+```
