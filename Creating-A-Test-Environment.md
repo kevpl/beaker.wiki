@@ -78,12 +78,6 @@ The platform's format is `/^OSFAMILY-VERSION-ARCH.*$/` where `OSFAMILY` is one o
 
 `VERSION`'s format is not enforced, but should reflect the `OSFAMILY` selected (ie, ubuntu-1204-i386-master, scientific-6-i386-agent, etc).  `ARCH`'s format is also not enforced, but should be appropriate to the `OSFAMILY` selected (ie, ubuntu-1204-i386-master, sles-11-x86_64-master, debian-7-amd64-master, etc).
 
-## Roles, What Are They? ##
-Each host in a host configuration file is defined to have one or more roles.  Beaker supports the roles `master`, `agent`, `frictionless`, `dashboard` and `database`.  These roles indicate what PE responsibilities the host will assume.  If PE is installed as part of the Beaker test execution then the roles will be honored (ie, the host defined as `master` will become the PE master node).  Other than PE installation, the roles provide short cuts to node access.  In tests you can refer to nodes by role:
-
-    on master, "echo hello"
-    on database, "echo hello"
-
 ## Supported Virtualization Providers ##
 * [VMWare Fusion](https://github.com/puppetlabs/beaker/wiki/VMWare-Fusion-Support)
 * [EC2](https://github.com/puppetlabs/beaker/wiki/EC2-Support)
