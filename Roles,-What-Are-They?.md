@@ -40,5 +40,5 @@ In this case I've created the new roles `nodes`, `centos` and `ubuntu`.  These r
 ```
 on centos, 'echo I'm the centos box'
 on ubuntu, 'echo I'm the ubuntu box'
-on nodes, 'this will be repeated, as it is executed on both defined hosts'
+on nodes, 'echo this command will be executed on both defined hosts'
 ```
