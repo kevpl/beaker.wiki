@@ -16,6 +16,7 @@
     * [Openstack](https://github.com/puppetlabs/beaker/wiki/Openstack-Support)
     * [Solaris](https://github.com/puppetlabs/beaker/wiki/Solaris-Support)
  * [The Command Line](https://github.com/puppetlabs/beaker/wiki/The-Command-Line)
+ * [Argument Processing and Precedence](https://github.com/puppetlabs/beaker/wiki/Argument-Processing-and-Precedence)
  * [The Beaker DSL API](https://github.com/puppetlabs/beaker/wiki/The-Beaker-DSL-API)
     * [Beaker DSL on rdoc.info](http://rdoc.info/github/puppetlabs/beaker/master/Beaker/DSL)
  * [Let's Write a Test!](https://github.com/puppetlabs/beaker/wiki/Let%27s-Write-a-Test!)
