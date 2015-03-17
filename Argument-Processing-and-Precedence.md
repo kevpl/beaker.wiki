@@ -1,5 +1,16 @@
 Beaker uses arguments and settings from a variety of sources to determine how your test run is executed.
 
+*  [Environment Variables](https://github.com/puppetlabs/beaker/wiki/Argument-Processing-and-Precedence#environment-variables)
+* [Host/Config File Options](https://github.com/puppetlabs/beaker/wiki/Argument-Processing-and-Precedence#host-file-options)
+* [ARGV](https://github.com/puppetlabs/beaker/wiki/Argument-Processing-and-Precedence#argv-or-provided-arguments-array)
+  * [Supported Command Line Arguments](https://github.com/puppetlabs/beaker/wiki/Argument-Processing-and-Precedence#supported-command-line-arguments)
+* [Options File Values](https://github.com/puppetlabs/beaker/wiki/Argument-Processing-and-Precedence#options-file-values)
+  * [Example Options File](https://github.com/puppetlabs/beaker/wiki/Argument-Processing-and-Precedence#example-options-file)
+* [Default Values](https://github.com/puppetlabs/beaker/wiki/Argument-Processing-and-Precedence#default-values)
+  * [Beaker Default Values](https://github.com/puppetlabs/beaker/wiki/Argument-Processing-and-Precedence#beaker-default-values)
+* [Priority of Settings](https://github.com/puppetlabs/beaker/wiki/Argument-Processing-and-Precedence#priority-of-settings)
+
+
 ## Environment Variables
 ###Supported Environment Variables:
 ```
@@ -61,7 +72,7 @@ CONFIG:
 
 ## ARGV or Provided Arguments Array
 ```
- beaker --debug --tests acceptance/tests/base/host.rb --hosts configs/fusion/winfusion.cfg
+$ beaker --debug --tests acceptance/tests/base/host.rb --hosts configs/fusion/winfusion.cfg
 ```
 `--debug`, `--tests acceptance/tests/base/host.rb` and `--hosts configs/fusion/winfusion.cfg` are the provided command line values for this test run.
 
@@ -149,7 +160,7 @@ Usage: beaker [options...]
 
 ## Options File Values
 ``` 
- beaker --options-file additional_options.rb
+$ beaker --options-file additional_options.rb
 ```
 The additional options file is provided with `--options-file /path/to/file.rb`.  The file itself must contain a properly formatted Ruby hash.  You can override any beaker internal option variable in the options file hash, but you have to associate the new value with the correct, internal key name.
 
