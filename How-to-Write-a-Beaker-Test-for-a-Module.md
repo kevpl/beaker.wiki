@@ -50,7 +50,7 @@ Using puppetlabs-mysql as an example module.
 ###Create the spec_helper_acceptance.rb
 
 Create example file spec_helper_acceptance.rb:
-```
+```ruby
 require 'beaker-rspec'
 require 'pry'
 
@@ -87,7 +87,7 @@ Update spec_helper_acceptance.rb to reflect the module under test.  You will nee
 
 In module's top level directory edit Gemfile.
 
-Add "gem 'beaker-rspec', :require => false" under "group :development, :test do".
+Add `gem 'beaker-rspec', :require => false` under `group :development, :test do`.
 
     bundle install
 
@@ -113,7 +113,7 @@ Spec tests are written in <a href = "http://rspec.info/">RSpec</a>.
 
 Example spec file (mysql_account_delete_spec.rb):
 
-```
+```ruby
 require 'spec_helper_acceptance'
 
 describe 'mysql::server::account_security class' do
