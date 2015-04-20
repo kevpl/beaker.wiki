@@ -61,7 +61,6 @@ end
 
 RSpec.configure do |c|
   module_root = File.expand_path(File.join(File.dirname(__FILE__), '..'))
-  module_name = module_root.split('/').last
 
   c.formatter = :documentation
 
