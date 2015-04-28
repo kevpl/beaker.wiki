@@ -21,6 +21,7 @@
  * [Argument Processing and Precedence](https://github.com/puppetlabs/beaker/wiki/Argument-Processing-and-Precedence)
  * [Running Masterless Beaker](https://github.com/puppetlabs/beaker/wiki/Beaker-with-Masterless-Puppet)
  * [The Beaker DSL API](https://github.com/puppetlabs/beaker/wiki/The-Beaker-DSL-API)
+    * [Shared Options for Executing Beaker Commands](https://github.com/puppetlabs/beaker/wiki/Shared-Options-for-Executing-Beaker-Commands)
     * [Beaker DSL on rdoc.info](http://rdoc.info/github/puppetlabs/beaker/master/Beaker/DSL)
  * [Let's Write a Test!](https://github.com/puppetlabs/beaker/wiki/Let%27s-Write-a-Test!)
  * [Access The Live Test Console with Pry](https://github.com/puppetlabs/beaker/wiki/Access-the-Live-Test-Console-with-Pry)
