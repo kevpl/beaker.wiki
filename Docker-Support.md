@@ -60,6 +60,25 @@ Unless the image configuration changes you might want to keep the Docker image f
     CONFIG: 
       type: foss
 
+### Reuse Docker Image ###
+In case you want to rerun the puppet again on the docker container, you can pass BEAKER_provision=no on the command line to set the env. Add this line in you default.ml file
+
+```
+HOSTS:
+  centos6-64:
+    roles:
+     - agent
+    platform: el-6-x86_64
+    image: centos:6.6
+    hypervisor: docker
+CONFIG:
+  type: foss
+  log_level: verbose
+ssh:
+  password: root
+  auth_methods: ["password"]
+```
+
 ### Example Output
 
 For this example made a new docker nodeset file in the [puppetlabs-inifile](https://github.com/puppetlabs/puppetlabs-inifile) repo and ran the ini_setting_spec.rb spec:
