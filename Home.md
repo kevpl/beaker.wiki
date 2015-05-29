@@ -20,6 +20,7 @@
  * [The Command Line](https://github.com/puppetlabs/beaker/wiki/The-Command-Line)
  * [Argument Processing and Precedence](https://github.com/puppetlabs/beaker/wiki/Argument-Processing-and-Precedence)
  * [Running Masterless Beaker](https://github.com/puppetlabs/beaker/wiki/Beaker-with-Masterless-Puppet)
+ * [Types, Puppet 4, & The All-In-One Agent](https://github.com/puppetlabs/beaker/wiki/Types,-Puppet-4,-and-the-All-In-One-Agent)
  * [The Beaker DSL API](https://github.com/puppetlabs/beaker/wiki/The-Beaker-DSL-API)
     * [Shared Options for Executing Beaker Commands](https://github.com/puppetlabs/beaker/wiki/Shared-Options-for-Executing-Beaker-Commands)
     * [Beaker DSL on rdoc.info](http://rdoc.info/github/puppetlabs/beaker/master/Beaker/DSL)
