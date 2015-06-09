@@ -1,6 +1,7 @@
 ![Beaker Muppet Image](http://images4.wikia.nocookie.net/__cb20101015151248/muppet/images/0/05/Beaker.jpg)
 
 ## Beaker Info
+* [Beaker Owners & Reviewers](https://github.com/puppetlabs/beaker/wiki/Beaker-Owners-&-Reviewers)
 * [How to install](https://github.com/puppetlabs/beaker/wiki/Beaker-Installation)
 * [How to Beaker](https://github.com/puppetlabs/beaker/wiki/How-To-Beaker)
  * [Overview](https://github.com/puppetlabs/beaker/wiki/Overview)
