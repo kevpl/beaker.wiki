@@ -1,4 +1,5 @@
 # Reviewers/Maintainers For Beaker
+For the majority of Beaker new code will be reviewed and merged by these owners.
 
 |Owners|
 |:------:|
@@ -6,6 +7,7 @@
 |[Kevin Imber (kevpl)](https://github.com/kevpl)|
 
 # Reviewers/Maintainers For Specific Areas of Beaker
+For code to land in these specific areas of Beaker the following owners must provide review and :+1: 
 
  Code | Owners 
 :-------:|:----------:
