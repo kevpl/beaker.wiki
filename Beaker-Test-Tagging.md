@@ -13,6 +13,7 @@ Add tags to a Beaker test at the beginning, like you would if you were using con
 - A test that is not executed due to a tag will be considered a ‘skipped’ test
 - Tags are free form strings and will not be subjected to any correctness testing
 - Tags are NOT case sensitive
+- Tagging was added after Beaker 2.14.1.  If you're using that version or older, this isn't available
 
 ## Test Examples
 
