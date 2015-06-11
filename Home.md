@@ -28,6 +28,7 @@
     * [Beaker DSL on rdoc.info](http://rdoc.info/github/puppetlabs/beaker/master/Beaker/DSL)
  * [Let's Write a Test!](https://github.com/puppetlabs/beaker/wiki/Let%27s-Write-a-Test!)
  * [Access The Live Test Console with Pry](https://github.com/puppetlabs/beaker/wiki/Access-the-Live-Test-Console-with-Pry)
+ * [Test Tagging](https://github.com/puppetlabs/beaker/wiki/Beaker-Test-Tagging)
 * [Beaker vs. Beaker-rspec](https://github.com/puppetlabs/beaker/wiki/beaker-vs.-beaker-rspec)
 * [How to Write a Beaker Test for a Module Using beaker-rspec](https://github.com/puppetlabs/beaker/wiki/How-to-Write-a-Beaker-Test-for-a-Module)
 
