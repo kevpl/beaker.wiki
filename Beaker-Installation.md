@@ -4,7 +4,7 @@
 
 ##Requirements
 
-* Ruby 1.9+, 2.1.5 & 2.1.6
+* Ruby 1.9+, 2.1.5 or 2.1.6
 * libxml2, libxslt (needed for the [Nokogiri](http://nokogiri.org/tutorials/installing_nokogiri.html) gem)
 * g++ (needed for the [unf_ext](http://rubydoc.info/gems/unf_ext/) gem)
 * curl (needed for some DSL functions to be able to execute successfully)
