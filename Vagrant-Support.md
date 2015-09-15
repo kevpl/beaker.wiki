@@ -26,3 +26,22 @@ VagrantFiles are created per host configuration file.  They can be found in the 
     > cd .vagrant/beaker_vagrant_files; ls
     sample.cfg
     > cd sample.c
+
+It is possible to have the VirtualBox VM run with a GUI (i.e. non-headless mode) by specifying ``vb_gui`` of any non-nil value in the config file, i.e.:
+
+### example Vagrant hosts file with vb_gui ###
+    HOSTS:
+      ubuntu-1404-x64:
+        roles:
+          - master
+          - agent
+          - dashboard
+          - cloudpro
+        platform: ubuntu-1404-x86_64
+        hypervisor: vagrant
+        box: puppetlabs/ubuntu-14.04-64-nocm
+        box_url: https://vagrantcloud.com/puppetlabs/boxes/ubuntu-14.04-64-nocm
+        vb_gui: true
+    CONFIG:
+      nfs_server: none
+      consoleport: 443
