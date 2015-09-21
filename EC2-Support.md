@@ -42,7 +42,7 @@ AMIs are built for PE based installs on:
 Beaker will automagically provision EC2 nodes, provided the 'platform:' section of your config file lists a supported platform type: ubuntu-10.04-i386, el-6-x86_64, el-6-i386, el-5-i386.
 
 ### Supported EC2 Variables ###
-The variables can either be set per-host or globally.
+These variables can either be set per-host or globally.
 ####`additional_ports`####
 Ports to be opened on the instance, in addition to those opened by Beaker to support Puppet functionality.  Can be a single value or an array.  Example valid values: 1001, [1001], [1001, 1002].
 
