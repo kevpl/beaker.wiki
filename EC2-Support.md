@@ -42,8 +42,9 @@ AMIs are built for PE based installs on:
 Beaker will automagically provision EC2 nodes, provided the 'platform:' section of your config file lists a supported platform type: ubuntu-10.04-i386, el-6-x86_64, el-6-i386, el-5-i386.
 
 ### Supported EC2 Variables ###
+The variables can either be set per-host or globally.
 ####`additional_ports`####
-Ports to be opened on the instance, in addition to those opened by Beaker to support Puppet functionality.  Can be a single value or an array.
+Ports to be opened on the instance, in addition to those opened by Beaker to support Puppet functionality.  Can be a single value or an array.  Example valid values: 1001, [1001], [1001, 1002].
 
 Ports opened by default:
 * all hosts have [22, 61613, 8139] opened
@@ -60,7 +61,7 @@ If defined the instance will be created in this EC2 subnet.  `vpc_id` must be de
 ####`subnet_ids`####
 If defined the instace will be crated in one of the provided array of EC2 subnets.  `vpc_id` must be defined.  Cannot be defined at the same time as `subnet_id`.
 ####`vmname`####
-Used to look up the pre-defined AMI information in `config/image_templates/ec2.yaml`.
+Used to look up the pre-defined AMI information in `config/image_templates/ec2.yaml`.  Will default to `platform` if not defined.
 #####Example ec2.yaml#####
 In this example the `vmname` would be `puppetlabs-centos-5-x86-64-west`.  Looking up the `vmname` in the `ec2.yaml` file provides an AMI ID by type (`pe` or `foss`) and the region.
 ```
