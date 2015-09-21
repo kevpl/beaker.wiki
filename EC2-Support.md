@@ -44,6 +44,13 @@ Beaker will automagically provision EC2 nodes, provided the 'platform:' section 
 ### Supported EC2 Variables ###
 ####`additional_ports`####
 Ports to be opened on the instance, in addition to those opened by Beaker to support Puppet functionality.  Can be a single value or an array.
+
+Ports opened by default:
+* all hosts have [22, 61613, 8139] opened
+* `master` will also have 8140 opened
+* `dashboard` will also have [443, 4433, 4435] opened
+* `database` will also have [5432, 8080, 8081] opened
+
 ####`amisize` ####
 The [instance type](https://aws.amazon.com/ec2/instance-types/) - defaults to `m1.small`.  
 ####`snapshot`####
