@@ -42,13 +42,20 @@ AMIs are built for PE based installs on:
 Beaker will automagically provision EC2 nodes, provided the 'platform:' section of your config file lists a supported platform type: ubuntu-10.04-i386, el-6-x86_64, el-6-i386, el-5-i386.
 
 ### Supported EC2 Variables ###
-####`snapshot`####
-The snapshot to use for ec2 instance creation.
+####`additional_ports`####
+Ports to be opened on the instance, in addition to those opened by Beaker to support Puppet functionality.  Can be a single value or an array.
 ####`amisize` ####
 The [instance type](https://aws.amazon.com/ec2/instance-types/) - defaults to `m1.small`.  
+####`snapshot`####
+The snapshot to use for ec2 instance creation.
+####`subnet_id`####
+If defined the instance will be created in this EC2 subnet.  `vpc_id` must be defined.  Cannot be defined at the same time as `subnet_ids`.
+####`subnet_ids`####
+If defined the instace will be crated in one of the provided array of EC2 subnets.  `vpc_id` must be defined.  Cannot be defined at the same time as `subnet_id`.
 ####`vmname`####
 Used to look up the pre-defined AMI information in `config/image_templates/ec2.yaml`.
 #####Example ec2.yaml#####
+In this example the `vmname` would be `puppetlabs-centos-5-x86-64-west`.  Looking up the `vmname` in the `ec2.yaml` file provides an AMI ID by type (`pe` or `foss`) and the region.
 ```
 AMI:
   puppetlabs-centos-5-x86-64-west:
@@ -56,13 +63,7 @@ AMI:
       :pe: ami-pl-12345
     :region: us-west-2
 ```
-####`additional_ports`####
-Ports to be opened on the instance, in addition to those opened by Beaker to support Puppet functionality.  Can be a single value or an array.
-####`vpc_id`####
-ID of the [VPC](https://aws.amazon.com/vpc/) to create the instances in.  If not provided will either use the default VPC for the provided region (marked as `isDefault`), otherwise falls back to `nil`.  If subnet information is provided (`subnet_id`/`subnet_ids`) this must be defined.
 ####`volume_size`####
 Size of the [EBS Volume](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EBSVolumes.html) that will be attached to the EC2 instance.
-####`subnet_id`####
-If defined the instance will be created in this EC2 subnet.  `vpc_id` must be defined.  Cannot be defined at the same time as `subnet_ids`.
-####`subnet_ids`####
-If defined the instace will be crated in one of the provided array of EC2 subnets.  `vpc_id` must be defined.  Cannot be defined at the same time as `subnet_id`.
+####`vpc_id`####
+ID of the [VPC](https://aws.amazon.com/vpc/) to create the instances in.  If not provided will either use the default VPC for the provided region (marked as `isDefault`), otherwise falls back to `nil`.  If subnet information is provided (`subnet_id`/`subnet_ids`) this must be defined.
