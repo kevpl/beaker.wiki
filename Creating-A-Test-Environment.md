@@ -59,6 +59,8 @@ Additionally, Beaker supports the following host options:
   * The directory where PE builds are located, may be local directory or a URL.
 * pe_ver
   * The version number of PE to install.
+* vagrant_memsize
+  * The memory size (in MB) for this host
 
 ## Supported Platforms ##
 Beaker depends upon each host in the configuration file having a platform type that is correctly formatted and supported.  The platform is used to determine how various operations are carried out internally (such as installing packages using the correct package manager for the given operating system).
