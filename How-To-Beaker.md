@@ -1,7 +1,9 @@
-* [Overview](https://github.com/puppetlabs/beaker/wiki/Overview)
-* [Beaker Installation](https://github.com/puppetlabs/beaker/wiki/Beaker-Installation)
-* [Creating A Test Environment](https://github.com/puppetlabs/beaker/wiki/Creating-A-Test-Environment)
-* [The Command Line](https://github.com/puppetlabs/beaker/wiki/The-Command-Line)
-* [The Beaker DSL](https://github.com/puppetlabs/beaker/wiki/The-Beaker-DSL)
-* [Let's Write a Test!](https://github.com/puppetlabs/beaker/wiki/Let%27s-Write-a-Test!)
-* [Access The Live Test Console with Pry](https://github.com/puppetlabs/beaker/wiki/Access-the-Live-Test-Console-with-Pry)
+![Beaker Muppet Image](https://cloud.githubusercontent.com/assets/6259/10741166/4d1d728a-7bf4-11e5-8d23-7e86f62446a6.jpg)
+
+## The Beaker project documentation has moved!
+
+The new location for Beaker documentation is with the Beaker code!
+
+You can find the docs at: https://github.com/puppetlabs/beaker/blob/master/docs/How-To-Beaker.md
+
+Happy Testing!
