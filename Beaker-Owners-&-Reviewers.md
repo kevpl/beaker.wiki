@@ -1,18 +1,9 @@
-# Reviewers/Maintainers For Beaker
-For the majority of Beaker new code will be reviewed and merged by these owners.
+![Beaker Muppet Image](https://cloud.githubusercontent.com/assets/6259/10741166/4d1d728a-7bf4-11e5-8d23-7e86f62446a6.jpg)
 
-|Owners|
-|:------:|
-|[Alice Nodelman (anodelman)](https://github.com/anodelman)|
-|[Kevin Imber (kevpl)](https://github.com/kevpl)|
+## The Beaker project documentation has moved!
 
-# Reviewers/Maintainers For Specific Areas of Beaker
-For code to land in these specific areas of Beaker the following owners must provide review and :+1: 
+The new location for Beaker documentation is with the Beaker code!
 
- Code | Owners 
-:-------:|:----------:
-Beaker::Hypervisor::Docker | [Richard Pijnenburg (electrical)](https://github.com/electrical)
-FreeBSD | [Peter Souter (petems)](https://github.com/petems)
-OpenBSD | [Matt Dainty (bodgit)](https://github.com/bodgit)
+You can find the docs at: https://github.com/puppetlabs/beaker/blob/master/docs/Beaker-Owners-Home.md-Reviewers.md
 
-
+Happy Testing!

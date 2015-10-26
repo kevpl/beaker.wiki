@@ -1,3 +1,9 @@
-Something wrong?  Need a new feature?  File Beaker bugs here:
+![Beaker Muppet Image](https://cloud.githubusercontent.com/assets/6259/10741166/4d1d728a-7bf4-11e5-8d23-7e86f62446a6.jpg)
 
-[beaker jira ticket tracker](https://tickets.puppetlabs.com/issues/?jql=project%20%3D%20BKR).
+## The Beaker project documentation has moved!
+
+The new location for Beaker documentation is with the Beaker code!
+
+You can find the docs at: https://github.com/puppetlabs/beaker/blob/master/docs/File-a-Beaker-Bug.md
+
+Happy Testing!
