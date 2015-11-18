@@ -25,7 +25,7 @@ This section is for known issues caused by the latest release that are (hopefull
 
 ### But I Need More Hotness!  When is the Next Hotness Coming Out?
 
-> Wednesday, December 2nd
+------------------->  **Wednesday, December 2nd**  <-------------------
 
 Beaker is scheduled to be released every two weeks following the closing of our sprints on Wednesdays.
 
@@ -33,7 +33,7 @@ If you have reason to need a release sooner, create a JIRA issue for this conver
 
 ### But What Will Be in the Next Hotness?
 
-The next release will be a PATCH release (default) ([semver.org](http://semver.org/) for context).
+The next release will be a **PATCH** release (default) ([semver.org](http://semver.org/) for context).
 
 You can check work that has already been merged between the last release and now with this [commit compare page](https://github.com/puppetlabs/beaker/compare/2.29.0...master).
 
