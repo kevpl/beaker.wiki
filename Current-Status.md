@@ -1,4 +1,4 @@
-This doc is to be able to give people some idea of Beaker's current status.  It's here to answer questions like "When is the next scheduled Beaker release?", etc.  If you have any questions about Beaker, this should be the first place you go.  If you can't find it here, or in the other [Beaker Docs](https://github.com/puppetlabs/beaker/tree/master/docs), then feel free to ping us in the Beaker HipChat room.
+This doc is to be able to give people some idea of Beaker's current status.  It's here to answer questions like "When is the next scheduled Beaker release?", etc.  If you have any questions about Beaker, this should be the first place you go.  If you can't find it here, or in the other [Beaker Docs](https://github.com/puppetlabs/beaker/tree/master/docs), then feel free to contact QE.
 
 # Released Beaker Info
 
