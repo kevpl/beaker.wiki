@@ -4,15 +4,15 @@ This doc is to be able to give people some idea of Beaker's current status.  It'
 
 ### Official Status GIF
 
-![](https://media.giphy.com/media/DVZXnepcu5Pbi/giphy.gif)
+![](http://ak-hdl.buzzfed.com/static/2015-05/26/20/imagebuzz/webdr06/anigif_optimized-10117-1432685788-15.gif)
 
 Official Status Caption Attempt:
 
-Big release made a little release!
+Did not see gem breakage coming..
 
 ### So What's the New Hotness?
 
-- [beaker 2.29.0](https://rubygems.org/gems/beaker/versions/2.29.0) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/2.29.0)
+- [beaker 2.29.1](https://rubygems.org/gems/beaker/versions/2.29.1) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/2.29.1)
 - [beaker-rspec 5.3.0](https://rubygems.org/gems/beaker-rspec/versions/5.3.0) - [Release Notes](https://github.com/puppetlabs/beaker-rspec/releases/tag/5.3.0)
 - [beaker-answers 0.3.1](https://rubygems.org/gems/beaker-answers/versions/0.3.1) - [Release Notes](https://github.com/puppetlabs/beaker-answers/releases/tag/0.3.1)
 - [beaker-hiera 0.1.1](https://rubygems.org/gems/beaker-hiera/versions/0.1.1) - [Release Notes](https://github.com/puppetlabs/beaker-hiera/releases/tag/0.1.1)
