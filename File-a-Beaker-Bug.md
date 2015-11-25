@@ -4,6 +4,6 @@
 
 The new location for Beaker documentation is with the Beaker code!
 
-You can find the docs at: https://github.com/puppetlabs/beaker/blob/master/docs/File-a-Beaker-Bug.md
+You can find the docs at: https://github.com/puppetlabs/beaker/blob/master/docs/README.md
 
 Happy Testing!

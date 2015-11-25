@@ -4,6 +4,6 @@
 
 The new location for Beaker documentation is with the Beaker code!
 
-You can find the docs at: https://github.com/puppetlabs/beaker/blob/master/docs/How-to-Write-a-Beaker-Test-for-a-Module.md
+You can find the docs at: https://github.com/puppetlabs/beaker/blob/master/docs/README.md
 
 Happy Testing!
