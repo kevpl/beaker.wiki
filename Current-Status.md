@@ -4,11 +4,11 @@ This doc is to be able to give people some idea of Beaker's current status.  It'
 
 ### Official Status GIF
 
-![](http://img.pandawhale.com/post-60088-its-alive-my-creation-is-alive-g2Ee.gif)
+![](http://www.reactiongifs.com/wp-content/uploads/2012/12/good-day-sir.gif)
 
 Official Status Caption Attempt:
 
-[does not need]
+(unnecessary. Beaker wasn't actually difficult, I'm just finding good Gene Wilder GIFs)
 
 ### So What's the New Hotness?
 
