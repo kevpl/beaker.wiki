@@ -25,7 +25,9 @@ This section is for known issues caused by the latest release that are (hopefull
 
 ### But I Need More Hotness!  When is the Next Hotness Coming Out?
 
-------------------->  **Wednesday, December 30th**  <-------------------
+------------------->  **ASAP**  <-------------------
+
+Why the change? We're delaying the release for [BKR-648](http://tickets.puppetlabs.com/browse/BKR-648), which I'm trying to get up and out as fast as possible.
 
 Beaker is scheduled to be released every two weeks following the closing of our sprints on Wednesdays.
 
