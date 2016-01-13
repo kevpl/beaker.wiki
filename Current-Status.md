@@ -12,7 +12,7 @@ Marching Orders Received
 
 ### So What's the New Hotness?
 
-- [beaker 2.31.0](https://rubygems.org/gems/beaker/versions/2.31.0) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/2.31.0)
+- [beaker 2.32.0](https://rubygems.org/gems/beaker/versions/2.32.0) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/2.32.0)
 - [beaker-rspec 5.3.0](https://rubygems.org/gems/beaker-rspec/versions/5.3.0) - [Release Notes](https://github.com/puppetlabs/beaker-rspec/releases/tag/5.3.0)
 - [beaker-answers 0.3.1](https://rubygems.org/gems/beaker-answers/versions/0.3.1) - [Release Notes](https://github.com/puppetlabs/beaker-answers/releases/tag/0.3.1)
 - [beaker-hiera 0.1.1](https://rubygems.org/gems/beaker-hiera/versions/0.1.1) - [Release Notes](https://github.com/puppetlabs/beaker-hiera/releases/tag/0.1.1)
@@ -25,7 +25,7 @@ This section is for known issues caused by the latest release that are (hopefull
 
 ### But I Need More Hotness!  When is the Next Hotness Coming Out?
 
-------------------->  **ASAP**  <-------------------
+------------------->  **Wednesday, January 27th**  <-------------------
 
 Why the change? We're delaying the release for [BKR-648](http://tickets.puppetlabs.com/browse/BKR-648), which I'm trying to get up and out as fast as possible.
 
@@ -37,6 +37,6 @@ If you have reason to need a release sooner, create a JIRA issue for this conver
 
 The next release will be a **PATCH** release (default) ([semver.org](http://semver.org/) for context).
 
-You can check work that has already been merged between the last release and now with this [commit compare page](https://github.com/puppetlabs/beaker/compare/2.31.0...master).
+You can check work that has already been merged between the last release and now with this [commit compare page](https://github.com/puppetlabs/beaker/compare/2.32.0...master).
 
 For work that's currently waiting to be merged, check our [github PRs page](https://github.com/puppetlabs/beaker/pulls).
