@@ -4,11 +4,11 @@ This doc is to be able to give people some idea of Beaker's current status.  It'
 
 ### Official Status GIF
 
-![](https://media.giphy.com/media/d2YTSp6EhVBN7wY0/giphy.gif)
+![](http://i.imgur.com/GYUuqgW.gif)
 
 Official Status Caption Attempt:
 
-Marching Orders Received
+(not needed)
 
 ### So What's the New Hotness?
 
@@ -26,8 +26,6 @@ This section is for known issues caused by the latest release that are (hopefull
 ### But I Need More Hotness!  When is the Next Hotness Coming Out?
 
 ------------------->  **Wednesday, January 27th**  <-------------------
-
-Why the change? We're delaying the release for [BKR-648](http://tickets.puppetlabs.com/browse/BKR-648), which I'm trying to get up and out as fast as possible.
 
 Beaker is scheduled to be released every two weeks following the closing of our sprints on Wednesdays.
 
