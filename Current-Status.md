@@ -4,7 +4,7 @@ This doc is to be able to give people some idea of Beaker's current status.  It'
 
 ### Official Status GIF
 
-![](http://vignette1.wikia.nocookie.net/degrassi/images/f/f5/Cisco_my_bb.gif/revision/latest?cb=20150914225705)
+![](https://s-media-cache-ak0.pinimg.com/236x/7e/9d/90/7e9d906a82cb3867b435f9cf39108c3d.jpg)
 
 Official Status Caption Attempt:
 
@@ -12,7 +12,7 @@ Official Status Caption Attempt:
 
 ### So What's the New Hotness?
 
-- [beaker 2.38.0](https://rubygems.org/gems/beaker/versions/2.38.0) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/2.38.0)
+- [beaker 2.38.0](https://rubygems.org/gems/beaker/versions/2.38.1) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/2.38.1)
 - [beaker-rspec 5.3.0](https://rubygems.org/gems/beaker-rspec/versions/5.3.0) - [Release Notes](https://github.com/puppetlabs/beaker-rspec/releases/tag/5.3.0)
 - [beaker-answers 0.4.0](https://rubygems.org/gems/beaker-answers/versions/0.4.0) - [Release Notes](https://github.com/puppetlabs/beaker-answers/releases/tag/0.4.0)
 - [beaker-hiera 0.1.1](https://rubygems.org/gems/beaker-hiera/versions/0.1.1) - [Release Notes](https://github.com/puppetlabs/beaker-hiera/releases/tag/0.1.1)
@@ -35,6 +35,6 @@ If you have reason to need a release sooner, create a JIRA issue for this conver
 
 The next release will be a **PATCH** release (default) ([semver.org](http://semver.org/) for context).
 
-You can check work that has already been merged between the last release and now with this [commit compare page](https://github.com/puppetlabs/beaker/compare/2.38.0...master).
+You can check work that has already been merged between the last release and now with this [commit compare page](https://github.com/puppetlabs/beaker/compare/2.38.1...master).
 
 For work that's currently waiting to be merged, check our [github PRs page](https://github.com/puppetlabs/beaker/pulls).
