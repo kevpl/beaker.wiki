@@ -14,7 +14,7 @@ Hot Potato!
 
 - [beaker 2.40.0](https://rubygems.org/gems/beaker/versions/2.40.0) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/2.40.0)
 - [beaker-rspec 5.3.0](https://rubygems.org/gems/beaker-rspec/versions/5.3.0) - [Release Notes](https://github.com/puppetlabs/beaker-rspec/releases/tag/5.3.0)
-- [beaker-answers 0.4.0](https://rubygems.org/gems/beaker-answers/versions/0.4.0) - [Release Notes](https://github.com/puppetlabs/beaker-answers/releases/tag/0.4.0)
+- [beaker-answers 0.4.1](https://rubygems.org/gems/beaker-answers/versions/0.4.1) - [Release Notes](https://github.com/puppetlabs/beaker-answers/releases/tag/0.4.1)
 - [beaker-hiera 0.1.1](https://rubygems.org/gems/beaker-hiera/versions/0.1.1) - [Release Notes](https://github.com/puppetlabs/beaker-hiera/releases/tag/0.1.1)
 
 ### Any Reason I Should Doubt the Hotness?
